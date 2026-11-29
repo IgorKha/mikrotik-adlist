@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_68.txt
-! Version: 1.0.6.84
-! Last modified: 2026-11-22T06:20:23.369Z
+! Version: 1.0.7.4
+! Last modified: 2026-11-29T15:25:53.999Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 a.189.cn
 0.0.0.0 t.2merkato.com
@@ -200,7 +200,6 @@
 0.0.0.0 short.com.vn
 0.0.0.0 shortlink.com.au
 0.0.0.0 shortlinks.com.br
-0.0.0.0 shortlinks.com.tr
 0.0.0.0 siteonizleme.com.tr
 0.0.0.0 solinks.com.br
 0.0.0.0 spaceframegroup.com.au
@@ -288,7 +287,6 @@
 0.0.0.0 revrocket.eq-aibridge.com
 0.0.0.0 s.et4.de
 0.0.0.0 dwzz.eu.org
-0.0.0.0 ping.fb-cdn.net
 0.0.0.0 lnk.fd-serv.com
 0.0.0.0 link.feeturre.com
 0.0.0.0 linkko.fikydex.com
@@ -316,8 +314,6 @@
 0.0.0.0 link.goglogo.com
 0.0.0.0 share.goingsocial.gr
 0.0.0.0 go.goodmotion.de
-0.0.0.0 go.vic.gov.au
-0.0.0.0 go.gov.sg
 0.0.0.0 urlx.graphicwallet.com
 0.0.0.0 traffic.greenwingsmarketing.com
 0.0.0.0 lnk.growflow.com
@@ -477,7 +473,6 @@
 0.0.0.0 bio.mytsi.org
 0.0.0.0 app.myvcrd.com
 0.0.0.0 links.nanoleaf.me
-0.0.0.0 go.nasa.gov
 0.0.0.0 on.natgeo.com
 0.0.0.0 go.navi.gg
 0.0.0.0 on.nba.com
@@ -502,8 +497,6 @@
 0.0.0.0 go.nowth.is
 0.0.0.0 go.nsd.org
 0.0.0.0 li.nuabee.fr
-0.0.0.0 on.ny.gov
-0.0.0.0 on.nyc.gov
 0.0.0.0 on.nypl.org
 0.0.0.0 link.oarc.uk
 0.0.0.0 url.odds.team
@@ -515,6 +508,7 @@
 0.0.0.0 url-server-75g5.onrender.com
 0.0.0.0 sh.oo.gd
 0.0.0.0 n.opn.tl
+0.0.0.0 url.optidiscover.com
 0.0.0.0 url.fti.or.th
 0.0.0.0 user.spring8.or.jp
 0.0.0.0 s.wiz.or.id
@@ -542,7 +536,6 @@
 0.0.0.0 videos.pbi.tools
 0.0.0.0 to.pbs.org
 0.0.0.0 go.pedido.me
-0.0.0.0 link.peds.to
 0.0.0.0 p.pee.ee
 0.0.0.0 safelink.pengembangsebelah.com
 0.0.0.0 a.pg2.ir
@@ -918,7 +911,6 @@
 0.0.0.0 139.my
 0.0.0.0 13k.nz
 0.0.0.0 15.tn
-0.0.0.0 153in.net
 0.0.0.0 166.lv
 0.0.0.0 173ch1.org
 0.0.0.0 17mimei.club
@@ -1037,7 +1029,6 @@
 0.0.0.0 2sap.com
 0.0.0.0 2scan.co
 0.0.0.0 2short.ai
-0.0.0.0 2shorter.com
 0.0.0.0 2tea.ch
 0.0.0.0 2tf.net
 0.0.0.0 2tiny.in
@@ -1064,7 +1055,6 @@
 0.0.0.0 301.tv
 0.0.0.0 301l.ir
 0.0.0.0 302.pl
-0.0.0.0 30na.ma
 0.0.0.0 30t.me
 0.0.0.0 30tools.com
 0.0.0.0 31productions.de
@@ -1109,6 +1099,7 @@
 0.0.0.0 4-bio.link
 0.0.0.0 42jump.com
 0.0.0.0 42l.fr
+0.0.0.0 42url.com
 0.0.0.0 45h.it
 0.0.0.0 46.fi
 0.0.0.0 47.de
@@ -1195,6 +1186,7 @@
 0.0.0.0 77url.com
 0.0.0.0 7a.ink
 0.0.0.0 7c34.com
+0.0.0.0 7fth.cc
 0.0.0.0 7g7.ir
 0.0.0.0 7i.nu
 0.0.0.0 7i.se
@@ -1237,7 +1229,6 @@
 0.0.0.0 99forward.com
 0.0.0.0 99fw.in
 0.0.0.0 99links.in
-0.0.0.0 99vpn.pro
 0.0.0.0 9fx.org
 0.0.0.0 9g9.org
 0.0.0.0 9h.dk
@@ -1253,7 +1244,6 @@
 0.0.0.0 9u9.de
 0.0.0.0 9url.net
 0.0.0.0 9vpsta1.com
-0.0.0.0 a.gg
 0.0.0.0 a.nf
 0.0.0.0 a0.fr
 0.0.0.0 a11ypm.com
@@ -1352,6 +1342,7 @@
 0.0.0.0 adfa.st
 0.0.0.0 adfly.cc
 0.0.0.0 adfoc.us
+0.0.0.0 adfractal.com
 0.0.0.0 adialerts.com
 0.0.0.0 adil.win
 0.0.0.0 adjh.pt
@@ -1675,7 +1666,6 @@
 0.0.0.0 audiof.com
 0.0.0.0 augustinus.digital
 0.0.0.0 aur.li
-0.0.0.0 aurelus.link
 0.0.0.0 aus.md
 0.0.0.0 author.to
 0.0.0.0 autistic.training
@@ -1894,7 +1884,6 @@
 0.0.0.0 biolook.net
 0.0.0.0 biopagina.com
 0.0.0.0 bioprofile.link
-0.0.0.0 bioqr.me
 0.0.0.0 bioqrs.com
 0.0.0.0 bioreling.com
 0.0.0.0 biosite.info
@@ -2093,7 +2082,6 @@
 0.0.0.0 bridg.ee
 0.0.0.0 bridge.dev
 0.0.0.0 brief.ly
-0.0.0.0 briefen.me
 0.0.0.0 brightestbeginning.me
 0.0.0.0 brightsci.io
 0.0.0.0 briidge.life
@@ -2244,6 +2232,8 @@
 0.0.0.0 casinurl.io
 0.0.0.0 casio.link
 0.0.0.0 caslinks.com
+0.0.0.0 casnest.com
+0.0.0.0 casqaro.com
 0.0.0.0 casualient.com
 0.0.0.0 catalio.co
 0.0.0.0 catchingtherain.com
@@ -2417,7 +2407,6 @@
 0.0.0.0 clicky.me
 0.0.0.0 cliczy.com
 0.0.0.0 clik.now
-0.0.0.0 clik.rip
 0.0.0.0 clikk.in
 0.0.0.0 clikr.ir
 0.0.0.0 cliks.co
@@ -2452,7 +2441,6 @@
 0.0.0.0 clktrack.com
 0.0.0.0 cllab.co
 0.0.0.0 clmp.me
-0.0.0.0 clockurl.com
 0.0.0.0 clotplaynews.live
 0.0.0.0 cloudfare.icu
 0.0.0.0 cloudfronte.net
@@ -2858,7 +2846,6 @@
 0.0.0.0 dl-protect.link
 0.0.0.0 dl-rms.com
 0.0.0.0 dl100.cc
-0.0.0.0 dld.bz
 0.0.0.0 dlik.ch
 0.0.0.0 dlpeace.com
 0.0.0.0 dlsh.it
@@ -2965,7 +2952,6 @@
 0.0.0.0 durl.in
 0.0.0.0 dus.im
 0.0.0.0 dv.gd
-0.0.0.0 dviel.com
 0.0.0.0 dvlr.it
 0.0.0.0 dvo.tips
 0.0.0.0 dvrv.ai
@@ -3463,6 +3449,7 @@
 0.0.0.0 gacor22.me
 0.0.0.0 gacor66.me
 0.0.0.0 gacor99-vip.xyz
+0.0.0.0 gacora.biz
 0.0.0.0 gacorbos.me
 0.0.0.0 gacortangandewa.com
 0.0.0.0 gacortexas.co
@@ -3525,14 +3512,12 @@
 0.0.0.0 get-l.ink
 0.0.0.0 get-modern.com
 0.0.0.0 getabre.com
-0.0.0.0 getadsnow.org
 0.0.0.0 getashorturl.com
 0.0.0.0 getbio.co
 0.0.0.0 getbiolink.com
 0.0.0.0 getbiolink.me
 0.0.0.0 getblue.me
 0.0.0.0 getf.ly
-0.0.0.0 getfinefile.com
 0.0.0.0 getlasso.co
 0.0.0.0 getlickd.com
 0.0.0.0 getlink.at
@@ -3584,8 +3569,6 @@
 0.0.0.0 gjw.cx
 0.0.0.0 gkurl.us
 0.0.0.0 gl.am
-0.0.0.0 glatt.io
-0.0.0.0 glattly.com
 0.0.0.0 glb.pw
 0.0.0.0 glbass.com
 0.0.0.0 glblctzn.co
@@ -3770,7 +3753,6 @@
 0.0.0.0 gyntekbusiness.com
 0.0.0.0 h-ref.com
 0.0.0.0 h1.nu
-0.0.0.0 h2mhridayff.com
 0.0.0.0 h3x.ir
 0.0.0.0 h5bio.com
 0.0.0.0 ha4l.com
@@ -3811,7 +3793,6 @@
 0.0.0.0 hec.su
 0.0.0.0 heilynk.com
 0.0.0.0 hellokity.xyz
-0.0.0.0 hellotxt.com
 0.0.0.0 helo.ai
 0.0.0.0 help-on.com
 0.0.0.0 helvetqr.ch
@@ -3859,7 +3840,6 @@
 0.0.0.0 hiturl.at
 0.0.0.0 hivy.net
 0.0.0.0 hjkl.fr
-0.0.0.0 hjl.me
 0.0.0.0 hk6vdj4z.click
 0.0.0.0 hko.nu
 0.0.0.0 hl7.me
@@ -4047,7 +4027,6 @@
 0.0.0.0 ikhti.ar
 0.0.0.0 ikwer.com
 0.0.0.0 iky.fr
-0.0.0.0 ikztf.com
 0.0.0.0 ilang.in
 0.0.0.0 ild.info
 0.0.0.0 ilink-to.net
@@ -4095,7 +4074,6 @@
 0.0.0.0 inkristal777.motorcycles
 0.0.0.0 inlink.bio
 0.0.0.0 inlnk.co
-0.0.0.0 inlnk.ru
 0.0.0.0 inmusic.to
 0.0.0.0 inpq.me
 0.0.0.0 inrcup.com
@@ -4614,9 +4592,9 @@
 0.0.0.0 lc.cx
 0.0.0.0 lc-s.co
 0.0.0.0 lccs.ovh
+0.0.0.0 lckyrll.com
 0.0.0.0 lcp.ovh
 0.0.0.0 lcut.in
-0.0.0.0 ldgr.info
 0.0.0.0 ldjet.io
 0.0.0.0 leakslinks.com
 0.0.0.0 learn.to
@@ -4635,6 +4613,7 @@
 0.0.0.0 less.al
 0.0.0.0 lessnmore.net
 0.0.0.0 lesterchan.net
+0.0.0.0 letsconnect.fun
 0.0.0.0 letsharu.cc
 0.0.0.0 letx.be
 0.0.0.0 letz.kr
@@ -4769,7 +4748,6 @@
 0.0.0.0 linkatra.com
 0.0.0.0 linkaty.me
 0.0.0.0 linkb.ee
-0.0.0.0 linkbby.com
 0.0.0.0 linkbear.me
 0.0.0.0 linkbee.com
 0.0.0.0 linkbee.me
@@ -4958,7 +4936,6 @@
 0.0.0.0 linkshorteners.com
 0.0.0.0 linkshortify.com
 0.0.0.0 linkshortner.net
-0.0.0.0 linkshortner.online
 0.0.0.0 linkshrink.net
 0.0.0.0 linkshrink.org
 0.0.0.0 linksi.me
@@ -4966,6 +4943,7 @@
 0.0.0.0 linkslave.com
 0.0.0.0 linkslice.io
 0.0.0.0 linksm.tech
+0.0.0.0 linksminify.com
 0.0.0.0 linksnapro.com
 0.0.0.0 linksnip.me
 0.0.0.0 linksplit.io
@@ -5000,6 +4978,7 @@
 0.0.0.0 linkverkorten.com
 0.0.0.0 linkvertise.com
 0.0.0.0 linkvertise.net
+0.0.0.0 linkvip88.org
 0.0.0.0 linkvp.com
 0.0.0.0 linkvs.com
 0.0.0.0 linkwede.vip
@@ -5257,6 +5236,7 @@
 0.0.0.0 m3mi.com
 0.0.0.0 m42.pw
 0.0.0.0 m4rk.org
+0.0.0.0 m5.gs
 0.0.0.0 m5.lt
 0.0.0.0 m7p.ir
 0.0.0.0 maac.io
@@ -5523,7 +5503,6 @@
 0.0.0.0 molok.link
 0.0.0.0 momo.dm
 0.0.0.0 mondoagram.com
-0.0.0.0 monetiza.co
 0.0.0.0 monghaibon.live
 0.0.0.0 monghainam.life
 0.0.0.0 monly.id
@@ -5606,7 +5585,6 @@
 0.0.0.0 munbyn.biz
 0.0.0.0 mupf.me
 0.0.0.0 murl.com
-0.0.0.0 murl.gg
 0.0.0.0 murls.xyz
 0.0.0.0 mut.lu
 0.0.0.0 muth.io
@@ -5764,7 +5742,6 @@
 0.0.0.0 neontools.io
 0.0.0.0 nepolls.com
 0.0.0.0 nerdleveltech.com
-0.0.0.0 net46.net
 0.0.0.0 netbrandly.com
 0.0.0.0 neti.cc
 0.0.0.0 netizen303.org
@@ -6022,7 +5999,6 @@
 0.0.0.0 openmylink.io
 0.0.0.0 opent2.com
 0.0.0.0 opf.sh
-0.0.0.0 opizo.com
 0.0.0.0 opkale.me
 0.0.0.0 opli.xyz
 0.0.0.0 oplink.club
@@ -6137,7 +6113,6 @@
 0.0.0.0 pastirokok.com
 0.0.0.0 paths.to
 0.0.0.0 pathslab.com
-0.0.0.0 paut.to
 0.0.0.0 payfca.com
 0.0.0.0 paymash.io
 0.0.0.0 payskip.org
@@ -6331,6 +6306,7 @@
 0.0.0.0 preferredds.com
 0.0.0.0 prel.ink
 0.0.0.0 premex.link
+0.0.0.0 premierbet.live
 0.0.0.0 preml.ge
 0.0.0.0 prendre-rendezvous.com
 0.0.0.0 prephe.ro
@@ -6414,7 +6390,6 @@
 0.0.0.0 purefla.sh
 0.0.0.0 puri.na
 0.0.0.0 purls.eu
-0.0.0.0 pushlimit.org
 0.0.0.0 putar.link
 0.0.0.0 putar.win
 0.0.0.0 puugs.com
@@ -6493,6 +6468,7 @@
 0.0.0.0 qraus.com
 0.0.0.0 qrb.us
 0.0.0.0 qrbee.net
+0.0.0.0 qrbiolink.com
 0.0.0.0 qrcaard.com
 0.0.0.0 qrcc.io
 0.0.0.0 qrcc.me
@@ -6533,7 +6509,6 @@
 0.0.0.0 qrme.be
 0.0.0.0 qrmee.ru
 0.0.0.0 qrnamic.com
-0.0.0.0 qrnesign.com
 0.0.0.0 qrouton.jp
 0.0.0.0 qrpathway.com
 0.0.0.0 qrpol.com
@@ -6590,7 +6565,6 @@
 0.0.0.0 r0m.me
 0.0.0.0 r2c.one
 0.0.0.0 r2c.ovh
-0.0.0.0 r303.de
 0.0.0.0 r4u.in
 0.0.0.0 r8z.cn
 0.0.0.0 r9f.cn
@@ -6619,7 +6593,6 @@
 0.0.0.0 rawabty.com
 0.0.0.0 rayburn.link
 0.0.0.0 rayzershort.com
-0.0.0.0 razi-link.ir
 0.0.0.0 rb.gy
 0.0.0.0 rb6.me
 0.0.0.0 rbcz.io
@@ -6679,7 +6652,6 @@
 0.0.0.0 redditlink.org
 0.0.0.0 redilify.com
 0.0.0.0 redir.ec
-0.0.0.0 redir.fr
 0.0.0.0 redir.io
 0.0.0.0 redir.is
 0.0.0.0 redir.me
@@ -6839,13 +6811,11 @@
 0.0.0.0 rsurl.site
 0.0.0.0 rt.se
 0.0.0.0 rtc.la
-0.0.0.0 rtedq.com
 0.0.0.0 rtfo.site
 0.0.0.0 rtk.tools
 0.0.0.0 rtube.nl
 0.0.0.0 rtvote.com
 0.0.0.0 rtxt.co
-0.0.0.0 rubyurl.com
 0.0.0.0 rumahlink.com
 0.0.0.0 runi.surf
 0.0.0.0 runty.link
@@ -6956,6 +6926,7 @@
 0.0.0.0 sbotangandewa.com
 0.0.0.0 sbps.ms
 0.0.0.0 sbsb.kr
+0.0.0.0 sbtig.com
 0.0.0.0 sbux.co
 0.0.0.0 sbux.jp
 0.0.0.0 sbz.kr
@@ -6981,7 +6952,6 @@
 0.0.0.0 schowmarketing.com
 0.0.0.0 sck.io
 0.0.0.0 sclix.com
-0.0.0.0 scm.community
 0.0.0.0 scm.events
 0.0.0.0 scmexpo.com
 0.0.0.0 scnindustrial.com
@@ -7122,7 +7092,6 @@
 0.0.0.0 sho.ae
 0.0.0.0 sho.cat
 0.0.0.0 sho.pe
-0.0.0.0 shoco.one
 0.0.0.0 shoort.ch
 0.0.0.0 shoort.io
 0.0.0.0 shope.ee
@@ -7221,6 +7190,7 @@
 0.0.0.0 shortenme.me
 0.0.0.0 shortenmyurl.online
 0.0.0.0 shortenn.org
+0.0.0.0 shortenn.site
 0.0.0.0 shortenpay.com
 0.0.0.0 shortenpro.com
 0.0.0.0 shortenr.de
@@ -7435,6 +7405,7 @@
 0.0.0.0 shrt.vip
 0.0.0.0 shrtco.de
 0.0.0.0 shrten.com
+0.0.0.0 shrten.io
 0.0.0.0 shrten.us
 0.0.0.0 shrter.de
 0.0.0.0 shrtfly.com
@@ -7448,7 +7419,6 @@
 0.0.0.0 shrtn.app
 0.0.0.0 shrtn.ee
 0.0.0.0 shrtn.io
-0.0.0.0 shrtna.com
 0.0.0.0 shrtq.link
 0.0.0.0 shrtr.cc
 0.0.0.0 shrtso.com
@@ -7594,6 +7564,7 @@
 0.0.0.0 smal.lu
 0.0.0.0 small.cat
 0.0.0.0 smallit.cc
+0.0.0.0 smalllink.pro
 0.0.0.0 smalllnk.com
 0.0.0.0 smalltoolkit.com
 0.0.0.0 smallu.link
@@ -7603,6 +7574,7 @@
 0.0.0.0 smallurl.nl
 0.0.0.0 smarinsights.study
 0.0.0.0 smart.link
+0.0.0.0 smartli.me
 0.0.0.0 smartshortlinks.com
 0.0.0.0 smarturl.hu
 0.0.0.0 smarturl.it
@@ -7664,6 +7636,7 @@
 0.0.0.0 snip.link
 0.0.0.0 snip.ly
 0.0.0.0 snip.ng
+0.0.0.0 snipi.io
 0.0.0.0 snipify.net
 0.0.0.0 snipitx.com
 0.0.0.0 sniplify.me
@@ -7825,7 +7798,6 @@
 0.0.0.0 stnonline.com
 0.0.0.0 stoodsef.com
 0.0.0.0 stor.ee
-0.0.0.0 stor.live
 0.0.0.0 storagesch.com
 0.0.0.0 storals.com
 0.0.0.0 storeman.online
@@ -8013,7 +7985,6 @@
 0.0.0.0 tconnx.link
 0.0.0.0 tcp.pw
 0.0.0.0 tcr.link
-0.0.0.0 tcrn.ch
 0.0.0.0 tdi2u.com
 0.0.0.0 tdotly.com
 0.0.0.0 tdrive.li
@@ -8152,7 +8123,6 @@
 0.0.0.0 tiky.cc
 0.0.0.0 tikybio.com
 0.0.0.0 tilt.ltd
-0.0.0.0 timessquarefacts.com
 0.0.0.0 timewatch.info
 0.0.0.0 timnao.link
 0.0.0.0 timxxx.ink
@@ -8172,7 +8142,6 @@
 0.0.0.0 tiny.cc
 0.0.0.0 tiny.do
 0.0.0.0 tiny.ee
-0.0.0.0 tiny.ie
 0.0.0.0 tiny.lt
 0.0.0.0 tiny.ms
 0.0.0.0 tiny.one
@@ -8271,7 +8240,6 @@
 0.0.0.0 tlpjyh.com
 0.0.0.0 tlrd.pl
 0.0.0.0 tlrk.it
-0.0.0.0 tls.tc
 0.0.0.0 tlsn.io
 0.0.0.0 tlsurl.com
 0.0.0.0 tlx.kr
@@ -8332,6 +8300,7 @@
 0.0.0.0 toofficialwebsite.com
 0.0.0.0 toolaxy.com
 0.0.0.0 toolbites.com
+0.0.0.0 toolboxdaily.com
 0.0.0.0 toolify.link
 0.0.0.0 toolking.net
 0.0.0.0 toolkingo.com
@@ -8410,7 +8379,6 @@
 0.0.0.0 trimurl.co
 0.0.0.0 trimurls.com
 0.0.0.0 trisula88short.xyz
-0.0.0.0 tritri.my
 0.0.0.0 trizlink.com
 0.0.0.0 trk24.com
 0.0.0.0 trks.ca
@@ -8708,8 +8676,6 @@
 0.0.0.0 url2s.com
 0.0.0.0 url302x.icu
 0.0.0.0 url302x.top
-0.0.0.0 url38x.com
-0.0.0.0 url39x.com
 0.0.0.0 url4.eu
 0.0.0.0 url4.uk
 0.0.0.0 url5.eu
@@ -8722,7 +8688,6 @@
 0.0.0.0 url777x.com
 0.0.0.0 url77xx.com
 0.0.0.0 url7x.com
-0.0.0.0 url84.com
 0.0.0.0 url88.online
 0.0.0.0 urla.ru
 0.0.0.0 urlah.com
@@ -8745,7 +8710,6 @@
 0.0.0.0 urlchecker.info
 0.0.0.0 urlco.co
 0.0.0.0 urlcort.com
-0.0.0.0 urlcover.com
 0.0.0.0 urlcrop.com
 0.0.0.0 urlcut.app
 0.0.0.0 urlcut.at
@@ -8754,7 +8718,6 @@
 0.0.0.0 urlday.cc
 0.0.0.0 urlday.com
 0.0.0.0 urldeclic.com
-0.0.0.0 urldirect21-1.org
 0.0.0.0 urldn.com
 0.0.0.0 urle.me
 0.0.0.0 urlenco.de
@@ -8768,7 +8731,6 @@
 0.0.0.0 urlfile.xyz
 0.0.0.0 urlflea.com
 0.0.0.0 urlforyou.com
-0.0.0.0 urlfy.pro
 0.0.0.0 urlgeni.us
 0.0.0.0 urlgit.com
 0.0.0.0 urlgo.fr
@@ -8781,7 +8743,6 @@
 0.0.0.0 urlified.com
 0.0.0.0 urlify.cn
 0.0.0.0 urlify.eu
-0.0.0.0 urlify.link
 0.0.0.0 urlifypoint.com
 0.0.0.0 urlifys.com
 0.0.0.0 urlin.bio
@@ -8826,7 +8787,6 @@
 0.0.0.0 urls.by
 0.0.0.0 urls.direct
 0.0.0.0 urls.fr
-0.0.0.0 urls.ie
 0.0.0.0 urls.kr
 0.0.0.0 urls.ovh
 0.0.0.0 urls.to
@@ -8838,7 +8798,6 @@
 0.0.0.0 urlshor.com
 0.0.0.0 urlshort.ca
 0.0.0.0 urlshort.click
-0.0.0.0 urlshort.co
 0.0.0.0 urlshort.dev
 0.0.0.0 urlshort.rest
 0.0.0.0 urlshort.xyz
@@ -9129,7 +9088,6 @@
 0.0.0.0 vshorturl.com
 0.0.0.0 vsl.im
 0.0.0.0 vt802.us
-0.0.0.0 vtity.com
 0.0.0.0 vtns.io
 0.0.0.0 vtred.co
 0.0.0.0 vttje.top
@@ -9273,7 +9231,6 @@
 0.0.0.0 whs.link
 0.0.0.0 whstlr.us
 0.0.0.0 whts.cc
-0.0.0.0 whyiwu.com
 0.0.0.0 wi.sa
 0.0.0.0 wi.se
 0.0.0.0 wibu.me
@@ -9383,7 +9340,6 @@
 0.0.0.0 x.nu
 0.0.0.0 x-d.me
 0.0.0.0 x-i.me
-0.0.0.0 x-shrtn.com
 0.0.0.0 x10.mx
 0.0.0.0 x11.pw
 0.0.0.0 x1a.eu
@@ -9437,7 +9393,6 @@
 0.0.0.0 xn--0ca.co
 0.0.0.0 xn--57h.ws
 0.0.0.0 xn--a-4ka.eu
-0.0.0.0 xn--jvrr59b7kt3rm.com
 0.0.0.0 xn--k28h.tk
 0.0.0.0 xn--ka-uja.fr
 0.0.0.0 xn--ms8h.st
@@ -9598,7 +9553,6 @@
 0.0.0.0 yuk.nu
 0.0.0.0 yukibio.com
 0.0.0.0 yul.is
-0.0.0.0 yun.ir
 0.0.0.0 yurl.bio
 0.0.0.0 yvjycr.com
 0.0.0.0 yweb.com
@@ -9662,6 +9616,7 @@
 0.0.0.0 zhort.de
 0.0.0.0 zhort.link
 0.0.0.0 zhx.su
+0.0.0.0 zi.ma
 0.0.0.0 zi.pe
 0.0.0.0 ziadi.co
 0.0.0.0 zig.ht

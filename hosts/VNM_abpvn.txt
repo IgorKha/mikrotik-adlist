@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_16.txt
 ! Version: 1.0.17.82
-! Last modified: 2026-11-22T06:20:03.856Z
+! Last modified: 2026-11-29T15:25:39.780Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 !
 ! Title: VNM: ABPVN List

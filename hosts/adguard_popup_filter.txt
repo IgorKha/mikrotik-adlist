@@ -1,7 +1,8 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt
-! Version: 1.0.18.90
-! Last modified: 2026-11-22T06:19:49.559Z
+! Version: 1.0.18.95
+! Last modified: 2026-11-29T15:25:25.541Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
+0.0.0.0 adfractal.com
 0.0.0.0 runative-syndicate.com
 0.0.0.0 insightjs.com
 0.0.0.0 insightjs.org
@@ -298,6 +299,7 @@
 0.0.0.0 avlmy.com
 0.0.0.0 awecrptjmp.com
 0.0.0.0 bayshorline.com
+0.0.0.0 bbcwebhosting.com
 0.0.0.0 bbmoe.com
 0.0.0.0 bboy1.com
 0.0.0.0 bclogin-check.com
@@ -341,7 +343,6 @@
 0.0.0.0 clearwatch.tv
 0.0.0.0 click-for-preview.com
 0.0.0.0 clickblitzo.com
-0.0.0.0 clickpunch.icu
 0.0.0.0 cliphotbokep.xyz
 0.0.0.0 clixwells.com
 0.0.0.0 clladss.com
@@ -434,6 +435,7 @@
 0.0.0.0 hfr67jhqrw8.com
 0.0.0.0 hiasor.com
 0.0.0.0 highcpmgate.com
+0.0.0.0 hiiltrack.online
 0.0.0.0 hiiona.com
 0.0.0.0 hilltopads.net
 0.0.0.0 hnrgmc.com
@@ -679,7 +681,6 @@
 0.0.0.0 stortla.com
 0.0.0.0 strtgic.com
 0.0.0.0 stsbih.com.ba
-0.0.0.0 studiotrackmusic.com
 0.0.0.0 superfasti.co
 0.0.0.0 sxlflt.com
 0.0.0.0 synccora.com
@@ -1042,6 +1043,5 @@
 0.0.0.0 promo.vador.com
 0.0.0.0 bondeddarkenedswerve.com
 0.0.0.0 villainoussession.com
-0.0.0.0 gajukogyxywahu.com
 0.0.0.0 decafeligiblyhad.com
 0.0.0.0 rfesgftfefdesrfewsterwtfgewtfe.store
