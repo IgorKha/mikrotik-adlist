@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt
-! Version: 1.0.1.40
-! Last modified: 2026-11-22T06:20:02.909Z
+! Version: 1.0.1.41
+! Last modified: 2026-11-29T15:25:38.136Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 c-bingapis-com.dual-a-0034.a-msedge.net
 0.0.0.0 measure.office.com.akamaized.net
@@ -39,7 +39,21 @@
 0.0.0.0 g.bing.com
 0.0.0.0 raka.bing.com
 0.0.0.0 c.bingapis.com
+0.0.0.0 ecs.nel.measure.office.net.grt.edf.fr
+0.0.0.0 ecs.nel.measure.office.net.edf.fr
 0.0.0.0 measure.office.net.edgesuite.net
+0.0.0.0 js.monitor.azure.com.homeonair.net
+0.0.0.0 c455dbf95c4eb328dc8d756c607727e2.fp.measure.office.com.homeonair.net
+0.0.0.0 config.fp.measure.office.com.homeonair.net
+0.0.0.0 upload.fp.measure.office.com.homeonair.net
+0.0.0.0 upload2.fp.measure.office.com.homeonair.net
+0.0.0.0 ecs.nel.measure.office.net.homeonair.net
+0.0.0.0 excelonline.nel.measure.office.net.homeonair.net
+0.0.0.0 exo.nel.measure.office.net.homeonair.net
+0.0.0.0 m365cdn.nel.measure.office.net.homeonair.net
+0.0.0.0 onenoteonline.nel.measure.office.net.homeonair.net
+0.0.0.0 spo.nel.measure.office.net.homeonair.net
+0.0.0.0 teams.nel.measure.office.net.homeonair.net
 0.0.0.0 auc-visio-telemetry.officeapps.live.com
 0.0.0.0 brc-visio-telemetry.officeapps.live.com
 0.0.0.0 cac-visio-telemetry.officeapps.live.com
@@ -64,7 +78,8 @@
 0.0.0.0 noc-visio-telemetry.officeapps.live.com
 0.0.0.0 pgtbr1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtbr2-excel-telemetry-vip.officeapps.live.com
-0.0.0.0 pgtca1-powerpoint-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtbr2-word-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtca1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu1-word-telemetry-vip.officeapps.live.com
@@ -78,8 +93,9 @@
 0.0.0.0 pgteu4-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu4-word-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu5-excel-telemetry-vip.officeapps.live.com
+0.0.0.0 pgteu5-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgteu5-word-telemetry-vip.officeapps.live.com
-0.0.0.0 pgtmx1-excel-telemetry-vip.officeapps.live.com
+0.0.0.0 pgtsg1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtus1-excel-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtus1-powerpoint-telemetry-vip.officeapps.live.com
 0.0.0.0 pgtus1-word-telemetry-vip.officeapps.live.com
@@ -225,7 +241,6 @@
 0.0.0.0 c.cl.msn.com
 0.0.0.0 events.data.msn.cn
 0.0.0.0 events.data.msn.com
-0.0.0.0 events-sandbox.data.msn.cn
 0.0.0.0 events-sandbox.data.msn.com
 0.0.0.0 c.de.msn.com
 0.0.0.0 c.dk.msn.com
@@ -297,6 +312,7 @@
 0.0.0.0 toolbar.msn.com
 0.0.0.0 udc.msn.com
 0.0.0.0 zmetrics.msn.com
+0.0.0.0 adsyndication.msn.com.nsatc.net
 0.0.0.0 diagnostics.office.com
 0.0.0.0 diagnostics-eudb.office.com
 0.0.0.0 measure.office.com
@@ -335,7 +351,6 @@
 0.0.0.0 ir-tracking.trafficmanager.net
 0.0.0.0 irreverselookuptm.trafficmanager.net
 0.0.0.0 ism-telemetry.trafficmanager.net
-0.0.0.0 keyniusprod-events.trafficmanager.net
 0.0.0.0 legacywatson.trafficmanager.net
 0.0.0.0 o365diagtelemetry.trafficmanager.net
 0.0.0.0 office-events-data.trafficmanager.net
@@ -349,6 +364,7 @@
 0.0.0.0 telemetry-lcp.trafficmanager.net
 0.0.0.0 tm-analytics-pr.trafficmanager.net
 0.0.0.0 tm-enrollment-telemetry-datacore.trafficmanager.net
+0.0.0.0 us-mesh-events-data-leafs.trafficmanager.net
 0.0.0.0 vstelemetry.trafficmanager.net
 0.0.0.0 watsoncab.trafficmanager.net
 0.0.0.0 win-global-asimov-leafs-events-data.trafficmanager.net
@@ -378,12 +394,12 @@
 0.0.0.0 citrixtelemetryeh-alias.servicebus.windows.net
 0.0.0.0 citrixtelemetryeheu.servicebus.windows.net
 0.0.0.0 citrixtelemetryeheu-alias.servicebus.windows.net
+0.0.0.0 hme-live-loganalytics-namespace.servicebus.windows.net
 0.0.0.0 hme-uat-loganalytics-namespace.servicebus.windows.net
 0.0.0.0 kg-legacy-analytics.servicebus.windows.net
 0.0.0.0 licensingtelemetry-prod.servicebus.windows.net
 0.0.0.0 nexxtv-events.servicebus.windows.net
 0.0.0.0 prd-qlik-telemetry.servicebus.windows.net
-0.0.0.0 prod-eh-v1-analytics.servicebus.windows.net
 0.0.0.0 prod-eventhub-analytics.servicebus.windows.net
 0.0.0.0 production-jobactivity-analytics.servicebus.windows.net
 0.0.0.0 rawtelemetry-east.servicebus.windows.net

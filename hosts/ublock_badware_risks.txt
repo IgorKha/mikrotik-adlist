@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt
-! Version: 1.0.23.36
-! Last modified: 2026-11-22T06:20:22.415Z
+! Version: 1.0.23.39
+! Last modified: 2026-11-29T15:25:53.171Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 flexytalk.net
 0.0.0.0 vlc.de
@@ -202,6 +202,8 @@
 0.0.0.0 familysimulators.
 0.0.0.0 uoutube.com
 0.0.0.0 celxkpdir.com
+0.0.0.0 37.1.213.100
+0.0.0.0 23.109.87.170
 0.0.0.0 elooksjustli.one
 0.0.0.0 keepsclean.com
 0.0.0.0 rcuacroossonec.com.ua
@@ -241,6 +243,7 @@
 0.0.0.0 meet-flirts.com
 0.0.0.0 smart-tds.com
 0.0.0.0 nicking-unding.com
+0.0.0.0 164.132.74.156
 0.0.0.0 icetraff.com
 0.0.0.0 guardlnkcaptcha.com
 0.0.0.0 landings.namapper.com
@@ -271,6 +274,7 @@
 0.0.0.0 whatsapp-32w.pages.dev
 0.0.0.0 c0nt4ct-me.pages.dev
 0.0.0.0 ogtrk.net
+0.0.0.0 91.241.60.117
 0.0.0.0 mfilecloud.com
 0.0.0.0 xsharenode.com
 0.0.0.0 basesfiles.com
@@ -279,6 +283,8 @@
 0.0.0.0 freefiles-upload.com
 0.0.0.0 projecthygieia.com
 0.0.0.0 iridia.me
+0.0.0.0 nexuismods.com
+0.0.0.0 nexosmods.com
 0.0.0.0 nexusmops.com
 0.0.0.0 nexusmcds.com
 0.0.0.0 atnpx.com

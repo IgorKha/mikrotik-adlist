@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_66.txt
-! Version: 1.0.0.40
-! Last modified: 2026-11-22T06:20:02.355Z
+! Version: 1.0.0.41
+! Last modified: 2026-11-29T15:25:38.435Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 opex-service-eu-allawna-e3dde.fr-w01.cngw.allawnos.com
 0.0.0.0 classify-app-eu.allawnos.com
@@ -305,6 +305,7 @@
 0.0.0.0 iflow-sg.browser.heytapmobile.com
 0.0.0.0 iflow-th.browser.heytapmobile.com
 0.0.0.0 iflow-vn.browser.heytapmobile.com
+0.0.0.0 adx-ads-fr-heytapmobila-c7870.fr-w01.cngw.heytapmobile.com
 0.0.0.0 adx-op-fr-heytapmobilea-a7bbf.fr-w01.cngw.heytapmobile.com
 0.0.0.0 adx-u-in-heytapmobile-a-9ae47.in-s01.cngw.heytapmobile.com
 0.0.0.0 u-id.cpc.heytapmobile.com
@@ -328,6 +329,7 @@
 0.0.0.0 adx-op-in.heytapmobile.com
 0.0.0.0 adx-op-ru.heytapmobile.com
 0.0.0.0 adx-op-sg.heytapmobile.com
+0.0.0.0 adx-u-fr.heytapmobile.com
 0.0.0.0 adx-u-in.heytapmobile.com
 0.0.0.0 adx-u-ru.heytapmobile.com
 0.0.0.0 adx-u-sg.heytapmobile.com
@@ -345,6 +347,7 @@
 0.0.0.0 browser-api-id.heytapmobile.com
 0.0.0.0 browser-api-in.heytapmobile.com
 0.0.0.0 browser-api-my.heytapmobile.com
+0.0.0.0 browser-api-nz.heytapmobile.com
 0.0.0.0 browser-api-ph.heytapmobile.com
 0.0.0.0 browser-api-ru.heytapmobile.com
 0.0.0.0 browser-api-th.heytapmobile.com
