@@ -1,9 +1,9 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt
-! Version: 1.0.18.90
-! Last modified: 2026-11-22T06:19:49.559Z
+! Version: 1.0.18.98
+! Last modified: 2026-12-06T15:31:56.963Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
+0.0.0.0 adfractal.com
 0.0.0.0 runative-syndicate.com
-0.0.0.0 insightjs.com
 0.0.0.0 insightjs.org
 0.0.0.0 dga9amo.website
 0.0.0.0 profitableratecpmnetwork.com
@@ -14,7 +14,6 @@
 0.0.0.0 dtzgbt.com
 0.0.0.0 trackinginwtd.pro
 0.0.0.0 hentheautumnca.org
-0.0.0.0 greekexternal.com
 0.0.0.0 emgthroposit.org
 0.0.0.0 degreeeruptionpredator.com
 0.0.0.0 supersedeaccolade.com
@@ -24,7 +23,6 @@
 0.0.0.0 mercu-wgp.com
 0.0.0.0 dzqxwy.com
 0.0.0.0 ormatenqron.com
-0.0.0.0 pulse.neurostreamlink10.cfd
 0.0.0.0 dskcwz.com
 0.0.0.0 clk.ourdream.ai
 0.0.0.0 twimg.cash
@@ -34,7 +32,6 @@
 0.0.0.0 betus.com.pa
 0.0.0.0 as-pet.ams3.cdn.digitaloceanspaces.com
 0.0.0.0 lust-girls.com
-0.0.0.0 wizensbuphaga.sh
 0.0.0.0 happyleafmotion.com
 0.0.0.0 offer-extensions.com
 0.0.0.0 frhiys.com
@@ -44,11 +41,9 @@
 0.0.0.0 freebestgames2025.com
 0.0.0.0 b-short.link
 0.0.0.0 go.gsrv.dev
-0.0.0.0 kjfmvnuri.click
 0.0.0.0 host69k.cfd
 0.0.0.0 druggedrat.com
 0.0.0.0 sv1291.space
-0.0.0.0 ejretpiytkcna.website
 0.0.0.0 sparrowcanned.com
 0.0.0.0 dwlv.xyz
 0.0.0.0 host40x.cfd
@@ -69,13 +64,8 @@
 0.0.0.0 hostk.cfd
 0.0.0.0 dipperflightrecommend.com
 0.0.0.0 stinafulltiukmep.org
-0.0.0.0 parcelconsists.com
-0.0.0.0 protect-myphone.com
 0.0.0.0 sosalkebab.com
-0.0.0.0 droplink.digital
-0.0.0.0 flaegrudad.com
 0.0.0.0 cloudshielders.com
-0.0.0.0 tdcegypt.com
 0.0.0.0 cractivator.com
 0.0.0.0 update-macosx.com
 0.0.0.0 orlovskyi.com
@@ -85,11 +75,8 @@
 0.0.0.0 wmctjd.com
 0.0.0.0 buoydeparturediscontent.com
 0.0.0.0 plush-abuse.com
-0.0.0.0 obnoljac.com
 0.0.0.0 zipup.click
 0.0.0.0 cpmemes.cfd
-0.0.0.0 fileescd.cfd
-0.0.0.0 productdownload.pro
 0.0.0.0 catoixeam.click
 0.0.0.0 trgfx.b-cdn.net
 0.0.0.0 westfile-dl.click
@@ -101,34 +88,22 @@
 0.0.0.0 4bind2.cfd
 0.0.0.0 splendlddate.com
 0.0.0.0 tds.favbet.partners
-0.0.0.0 pbl3citto.com
 0.0.0.0 pnwrs5xz.click
 0.0.0.0 kdnvieos.my
-0.0.0.0 ufbcrgms.com
 0.0.0.0 directone.xyz
-0.0.0.0 dramaticsalad.com
 0.0.0.0 debridleech.com
-0.0.0.0 trckkkk.com
-0.0.0.0 loowhujoom.net
 0.0.0.0 glugherg.net
-0.0.0.0 feckurteg.net
 0.0.0.0 speedybytes.cfd
 0.0.0.0 directsnap.click
 0.0.0.0 land.izuchai.dance
-0.0.0.0 wobbly-birth.com
 0.0.0.0 movies-watch-time.club
-0.0.0.0 jhu8u9.pro
-0.0.0.0 fdolspwa.my
 0.0.0.0 predictivadnetwork.com
 0.0.0.0 tracking.pretrackings.com
 0.0.0.0 eyewondermedia.com
 0.0.0.0 my.toruftuiov.com
 0.0.0.0 esvpnjdntgr.com
 0.0.0.0 countabledawdlerunaudited.com
-0.0.0.0 lmj8i.pro
-0.0.0.0 ytru4.pro
 0.0.0.0 get.stoplocker.com
-0.0.0.0 globalwoldsinc.com
 0.0.0.0 randomadsrv.com
 0.0.0.0 crmentjg.com
 0.0.0.0 crmtt.livejasmin.com
@@ -137,7 +112,6 @@
 0.0.0.0 wenoolgo.icu
 0.0.0.0 s.pemsrv.com
 0.0.0.0 primeleech.com
-0.0.0.0 malikiresids.com
 0.0.0.0 dlmonitize.com
 0.0.0.0 beyourxfriend.com
 0.0.0.0 a.labadena.com
@@ -150,18 +124,15 @@
 0.0.0.0 yieldtrk.com
 0.0.0.0 antivi.xyz
 0.0.0.0 myreqdcompany.com
-0.0.0.0 impresivedate.com
 0.0.0.0 datingmeetnet.com
 0.0.0.0 celxkpdir.com
 0.0.0.0 vlcdownloads.com
-0.0.0.0 theupgradedata.com
 0.0.0.0 ckl.fbmedia-ckl.com
 0.0.0.0 uoutube.com
 0.0.0.0 searchmarquis.com
 0.0.0.0 updatemobilee.com
 0.0.0.0 impreslvedate.com
 0.0.0.0 brazzerssurvey.com
-0.0.0.0 hot-dating-here.life
 0.0.0.0 idreamed.com
 0.0.0.0 familialsimulation.com
 0.0.0.0 clickcanoe.com
@@ -170,13 +141,11 @@
 0.0.0.0 wonderful-day.club
 0.0.0.0 japanhotties.jp
 0.0.0.0 getmackeepersoftpro.xyz
-0.0.0.0 pressizer.net
 0.0.0.0 se05.biz
 0.0.0.0 celeb-trending.com
 0.0.0.0 check-update-today.com
 0.0.0.0 new-pressroom.com
 0.0.0.0 smartmnews.pro
-0.0.0.0 elxont.com
 0.0.0.0 securecd-smnd.com
 0.0.0.0 librateam.net
 0.0.0.0 centralheat.me
@@ -185,7 +154,6 @@
 0.0.0.0 trknex.com
 0.0.0.0 slotscity.g2afse.com
 0.0.0.0 quitzon.net
-0.0.0.0 movies-flix.club
 0.0.0.0 centent.slreamplay.cc
 0.0.0.0 claring-loccelkin.com
 0.0.0.0 adp13a.com
@@ -204,7 +172,6 @@
 0.0.0.0 tk6if76q.ab1n.net
 0.0.0.0 heauty-viesected.com
 0.0.0.0 vo2.qrlsx.com
-0.0.0.0 gsecurecontent.com
 0.0.0.0 track.wg-aff.com
 0.0.0.0 analyticsq1.com
 0.0.0.0 crentgate.com
@@ -298,6 +265,7 @@
 0.0.0.0 avlmy.com
 0.0.0.0 awecrptjmp.com
 0.0.0.0 bayshorline.com
+0.0.0.0 bbcwebhosting.com
 0.0.0.0 bbmoe.com
 0.0.0.0 bboy1.com
 0.0.0.0 bclogin-check.com
@@ -341,7 +309,6 @@
 0.0.0.0 clearwatch.tv
 0.0.0.0 click-for-preview.com
 0.0.0.0 clickblitzo.com
-0.0.0.0 clickpunch.icu
 0.0.0.0 cliphotbokep.xyz
 0.0.0.0 clixwells.com
 0.0.0.0 clladss.com
@@ -434,6 +401,7 @@
 0.0.0.0 hfr67jhqrw8.com
 0.0.0.0 hiasor.com
 0.0.0.0 highcpmgate.com
+0.0.0.0 hiiltrack.online
 0.0.0.0 hiiona.com
 0.0.0.0 hilltopads.net
 0.0.0.0 hnrgmc.com
@@ -529,6 +497,7 @@
 0.0.0.0 n91hg.com
 0.0.0.0 nan0cns.com
 0.0.0.0 navigatingnautical.xyz
+0.0.0.0 nekochat.cloud
 0.0.0.0 nersionitsumpute.com
 0.0.0.0 newmytrp.com
 0.0.0.0 nexusbloom.xyz
@@ -585,7 +554,6 @@
 0.0.0.0 popupsblocker.org
 0.0.0.0 ppcmate.com
 0.0.0.0 pretrackings.com
-0.0.0.0 prfwhite.com
 0.0.0.0 priestsuede.click
 0.0.0.0 prmtracking.com
 0.0.0.0 pro-adblocker.com
@@ -679,7 +647,6 @@
 0.0.0.0 stortla.com
 0.0.0.0 strtgic.com
 0.0.0.0 stsbih.com.ba
-0.0.0.0 studiotrackmusic.com
 0.0.0.0 superfasti.co
 0.0.0.0 sxlflt.com
 0.0.0.0 synccora.com
@@ -845,7 +812,6 @@
 0.0.0.0 bngtrak.com
 0.0.0.0 all-audio.pro
 0.0.0.0 b.we-are-anon.com
-0.0.0.0 sofq.site
 0.0.0.0 iceprogs.ru
 0.0.0.0 go.xl.ua
 0.0.0.0 go.zdos.ru
@@ -1042,6 +1008,5 @@
 0.0.0.0 promo.vador.com
 0.0.0.0 bondeddarkenedswerve.com
 0.0.0.0 villainoussession.com
-0.0.0.0 gajukogyxywahu.com
 0.0.0.0 decafeligiblyhad.com
 0.0.0.0 rfesgftfefdesrfewsterwtfgewtfe.store

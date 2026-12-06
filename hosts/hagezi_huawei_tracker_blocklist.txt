@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_73.txt
-! Version: 1.0.0.5
-! Last modified: 2026-11-22T06:20:02.982Z
+! Version: 1.0.0.6
+! Last modified: 2026-12-06T15:32:07.551Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 browsercfg-drcn.cloud.dbankcloud.cn
 0.0.0.0 ubacollect-drcn.cloud.dbankcloud.cn
@@ -146,7 +146,6 @@
 0.0.0.0 nsp-logservice-weardevice-p42-drcn.obs.cn-north-2.myhuaweicloud.com
 0.0.0.0 nsp-logservice-weardevice-p51-drcn.obs.cn-north-2.myhuaweicloud.com
 0.0.0.0 nsp-logservice-hiview-p01-drru.obs.ru-northwest-2.myhuaweicloud.ru
-0.0.0.0 logserver.nzxcloud.cn
 0.0.0.0 hihonor.api.useinsider.com
 0.0.0.0 logservice.vmall.com
 0.0.0.0 h4g3z1-native-huawei.web.app

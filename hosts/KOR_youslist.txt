@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_15.txt
 ! Version: 1.0.14.62
-! Last modified: 2026-11-22T06:20:03.667Z
+! Last modified: 2026-12-06T15:32:07.929Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 !
 ! Title: KOR: YousList
