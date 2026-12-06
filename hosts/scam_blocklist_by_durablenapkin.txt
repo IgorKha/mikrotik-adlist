@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt
-! Version: 1.0.22.65
-! Last modified: 2026-11-22T06:20:09.226Z
+! Version: 1.0.22.80
+! Last modified: 2026-12-06T15:32:11.963Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 1stfinancefirm.wixsite.com
 0.0.0.0 1stireland.com
@@ -32,13 +32,13 @@
 0.0.0.0 airup-romania.com
 0.0.0.0 airupsrbija.com
 0.0.0.0 aizipai.cn
+0.0.0.0 aldi-life.vip
 0.0.0.0 alindflepkaty14.pages.dev
 0.0.0.0 aliyaoberbrunnergreg21.myshopify.com
 0.0.0.0 allcars.cn
 0.0.0.0 allergyfl.com
 0.0.0.0 allstarshirt.com
 0.0.0.0 allupdatenow.com
-0.0.0.0 alohazing.com
 0.0.0.0 altruetech.com
 0.0.0.0 altwi-zgs.com
 0.0.0.0 amorpulse.com
@@ -52,6 +52,7 @@
 0.0.0.0 arthoodie.com
 0.0.0.0 arvetellefsen.no
 0.0.0.0 assassinfitness.com
+0.0.0.0 astronomyfitmisguided.com
 0.0.0.0 atlaspvs.com
 0.0.0.0 atoins.com
 0.0.0.0 atrendsz.com
@@ -98,7 +99,6 @@
 0.0.0.0 bite-life.com
 0.0.0.0 bitiiy.com
 0.0.0.0 bitsoft360.com
-0.0.0.0 bitsoft360.net
 0.0.0.0 blackabdo.company.site
 0.0.0.0 blsindiavisa.kr
 0.0.0.0 bmpro.tech
@@ -122,14 +122,14 @@
 0.0.0.0 campingsurfshop.com
 0.0.0.0 candlesbymadison.com
 0.0.0.0 canjaume.com
+0.0.0.0 caoefe.shop
 0.0.0.0 caraci.it
 0.0.0.0 casha.xyz
-0.0.0.0 cashspacex.org
 0.0.0.0 casualdating1.com
 0.0.0.0 cda-zalukaj.prv.pl
+0.0.0.0 charmbean.com
 0.0.0.0 chat-o-live.com
 0.0.0.0 cheat-on.com
-0.0.0.0 check-update-today.me
 0.0.0.0 chesssorrydescend.com
 0.0.0.0 chiclife.co.uk
 0.0.0.0 chikepod.com
@@ -138,7 +138,6 @@
 0.0.0.0 cibtvisas.com
 0.0.0.0 cinemak.pl
 0.0.0.0 cipustar.com
-0.0.0.0 cition.info
 0.0.0.0 cityofdream.co.uk
 0.0.0.0 ckkebt.shop
 0.0.0.0 clemoa.com
@@ -181,15 +180,16 @@
 0.0.0.0 dein-rundfunkbeitrag.de
 0.0.0.0 desiupload.in
 0.0.0.0 devifoodgrains.com
+0.0.0.0 deytee.com
 0.0.0.0 dezpez.com
 0.0.0.0 distrochooser.snehit.dev
 0.0.0.0 dkfodboldstore.com
 0.0.0.0 dleggere.com
 0.0.0.0 doh-gov.ph
+0.0.0.0 dolomiteoutlet.com
 0.0.0.0 dolystore.com
 0.0.0.0 dopestore.pl
 0.0.0.0 drakternorge.com
-0.0.0.0 drama-queen.cc
 0.0.0.0 draxu.com
 0.0.0.0 dreamgreenshoe.com
 0.0.0.0 dreamstee.com
@@ -197,9 +197,8 @@
 0.0.0.0 dresseloves.com
 0.0.0.0 dressesloves.com
 0.0.0.0 dresseslovesootd.com
-0.0.0.0 duitpanas.top
+0.0.0.0 dumanus.com
 0.0.0.0 e-indianvisa.com
-0.0.0.0 e-touristvisa.com
 0.0.0.0 e-touristvisaindia.com
 0.0.0.0 e-visa.ie
 0.0.0.0 e-visaindia.com
@@ -208,6 +207,7 @@
 0.0.0.0 easypayment.me
 0.0.0.0 ecomicrolab.com
 0.0.0.0 ecs-online.ffm.to
+0.0.0.0 edgeupgrade.com
 0.0.0.0 edwardjhutley107375938786edwardjrhutley70205433153583usps.com
 0.0.0.0 emberio.com
 0.0.0.0 enchantestore.myshopify.com
@@ -242,6 +242,7 @@
 0.0.0.0 famoury.com
 0.0.0.0 fapst.com
 0.0.0.0 faunugraipt.com
+0.0.0.0 faze0.com
 0.0.0.0 faze1.com
 0.0.0.0 faze10.com
 0.0.0.0 faze2.com
@@ -262,6 +263,7 @@
 0.0.0.0 filmersi.pl
 0.0.0.0 filmhit.pl
 0.0.0.0 filmhunt.pl
+0.0.0.0 filmiserial.pl
 0.0.0.0 filmo.agency
 0.0.0.0 filmobaza.pl
 0.0.0.0 filmy-online.eu
@@ -287,10 +289,10 @@
 0.0.0.0 fumekart.com
 0.0.0.0 fundanemt.org
 0.0.0.0 furnishmyhome.ca
-0.0.0.0 furykms.com
 0.0.0.0 fveco.com
 0.0.0.0 gamedrive.org
 0.0.0.0 gamingbuffs.com
+0.0.0.0 gamingtoolz.club
 0.0.0.0 gcqcanada.com
 0.0.0.0 gdzieobejrzec.com
 0.0.0.0 gearanime.com
@@ -313,9 +315,9 @@
 0.0.0.0 gladiadormalas.com.br
 0.0.0.0 glitchy.go2cloud.org
 0.0.0.0 globalvisacorp.com
+0.0.0.0 goglle.com
 0.0.0.0 goindiavisa.com
 0.0.0.0 gossvibe.com
-0.0.0.0 govmedcareers.com
 0.0.0.0 greatoffersnow.com
 0.0.0.0 gsport.com
 0.0.0.0 gtlinfrastructurelimited.com
@@ -331,6 +333,7 @@
 0.0.0.0 hindustantowergroupltd.com
 0.0.0.0 hippie-pets.com
 0.0.0.0 hityvod.pl
+0.0.0.0 hookahheroes.com
 0.0.0.0 hostpoco.com
 0.0.0.0 hotdebrid.com
 0.0.0.0 hotmod.eu
@@ -347,6 +350,7 @@
 0.0.0.0 icelandclothing.myshopify.com
 0.0.0.0 igloaptopto.net
 0.0.0.0 ikiha.com
+0.0.0.0 ikoee.com
 0.0.0.0 imagemotorcycles.co.nz
 0.0.0.0 imlb2c.com
 0.0.0.0 improtants.space
@@ -414,6 +418,7 @@
 0.0.0.0 kmspico-official.org
 0.0.0.0 kmspico.io
 0.0.0.0 kmspico.ws
+0.0.0.0 kmspicoofficial.com
 0.0.0.0 knightmods.com
 0.0.0.0 kongpixel.com
 0.0.0.0 kontribusiuang.top
@@ -423,7 +428,9 @@
 0.0.0.0 lasercutjewelry.net
 0.0.0.0 lds.xyz
 0.0.0.0 lemstore.com
+0.0.0.0 leonoremanry.sa.com
 0.0.0.0 lericettedifrancy74.com
+0.0.0.0 lesliespracklen.sa.com
 0.0.0.0 letteringift.com
 0.0.0.0 levath.com
 0.0.0.0 levelbash.com
@@ -438,6 +445,7 @@
 0.0.0.0 litcomplex.com
 0.0.0.0 look-like-star.myshopify.com
 0.0.0.0 lozly.com
+0.0.0.0 lucatee.com
 0.0.0.0 lucchesestore.online
 0.0.0.0 lucidtiger.com
 0.0.0.0 luckyhomie.com
@@ -452,7 +460,6 @@
 0.0.0.0 maxdebrid.com
 0.0.0.0 mayor4london.com
 0.0.0.0 mcds100.com
-0.0.0.0 meaningift.com
 0.0.0.0 mega-heritage.com
 0.0.0.0 mega-kino.pl
 0.0.0.0 microngroup.pro
@@ -467,6 +474,7 @@
 0.0.0.0 modmobile24.com
 0.0.0.0 monkstars.com
 0.0.0.0 ms-analytics.mywire.org
+0.0.0.0 msgclick.top
 0.0.0.0 mslfgl434.pages.dev
 0.0.0.0 mujib-store28.blogspot.com
 0.0.0.0 multifilmy.pl
@@ -505,6 +513,7 @@
 0.0.0.0 navi30.ru
 0.0.0.0 navi33.com
 0.0.0.0 navi35.com
+0.0.0.0 navi36.com
 0.0.0.0 navi36.ru
 0.0.0.0 navi38.ru
 0.0.0.0 navi39.ru
@@ -538,7 +547,6 @@
 0.0.0.0 new.gdtot.me
 0.0.0.0 newfootwearshop.com
 0.0.0.0 newgstore.com
-0.0.0.0 newoutdoorsale.com
 0.0.0.0 newpipe.app
 0.0.0.0 nextmrolympia.com
 0.0.0.0 nicelegant.com
@@ -565,6 +573,7 @@
 0.0.0.0 nonofy.com
 0.0.0.0 norfotball.com
 0.0.0.0 norgefotball.com
+0.0.0.0 norgeshoes.com
 0.0.0.0 notify-user-adjustments.vercel.app
 0.0.0.0 novabeds.ca
 0.0.0.0 nowefilmyonline.pl
@@ -628,7 +637,7 @@
 0.0.0.0 promotion40-form.com
 0.0.0.0 prpages.com
 0.0.0.0 pslcpdfhjmxpldvfrhttxxdqzgr2.godaddysites.com
-0.0.0.0 punchonsol.top
+0.0.0.0 punyauang.xyz
 0.0.0.0 q3i5q2r6.stackpathcdn.com
 0.0.0.0 qq51f.short.gy
 0.0.0.0 quitasueno.com
@@ -636,7 +645,7 @@
 0.0.0.0 re-captha-version-3-277.buzz
 0.0.0.0 reanimando.org
 0.0.0.0 reforest-iita.org
-0.0.0.0 reschedulepostca.info
+0.0.0.0 request.report
 0.0.0.0 resources4gaming.com
 0.0.0.0 revanced-extended.com
 0.0.0.0 rewardsgiantca.com
@@ -655,8 +664,6 @@
 0.0.0.0 rustdesk.secure-box.de
 0.0.0.0 sakuradate.com
 0.0.0.0 saveeeee.myshopify.com
-0.0.0.0 sberbank.avito.id19045617.info
-0.0.0.0 sberbank.id19845672.info
 0.0.0.0 seagulltee.com
 0.0.0.0 seans24.com.pl
 0.0.0.0 seasonsofficial.com
@@ -705,6 +712,7 @@
 0.0.0.0 sportswearfanatics.com
 0.0.0.0 sportswearforfans.com
 0.0.0.0 spotgee.com
+0.0.0.0 spreadstores.com
 0.0.0.0 stableuniswap.xyz
 0.0.0.0 staging.zendrop.com
 0.0.0.0 stallioncredit.com
@@ -717,7 +725,6 @@
 0.0.0.0 store-aleteia.org
 0.0.0.0 store-uni-app.com
 0.0.0.0 store25848025.company.site
-0.0.0.0 storeax.com
 0.0.0.0 storecollegeonline.com
 0.0.0.0 storesp.com
 0.0.0.0 streamboo.com
@@ -741,11 +748,13 @@
 0.0.0.0 tartannewzealand.myshopify.com
 0.0.0.0 tatatowers.com
 0.0.0.0 tbao684tryo.com
+0.0.0.0 tdgrop168.vip
 0.0.0.0 teezill.com
 0.0.0.0 telegramweb.vercel.app
 0.0.0.0 telemarktalk.com
+0.0.0.0 terinaverkler.click
 0.0.0.0 terverystaio.info
-0.0.0.0 teslatime.net
+0.0.0.0 teslacar.io
 0.0.0.0 theeaglebrand.company.site
 0.0.0.0 theneurobalancetherapy.org
 0.0.0.0 theonepercentcommunity.com
@@ -775,11 +784,12 @@
 0.0.0.0 trivo.uk
 0.0.0.0 trkucibqy.com
 0.0.0.0 tronilnk.com
+0.0.0.0 trump-drop.org
+0.0.0.0 trumpsupport.help
 0.0.0.0 turtleclient.xyz
 0.0.0.0 twinsbio.com
 0.0.0.0 twitterr.com
 0.0.0.0 ucureo.com
-0.0.0.0 udemy-creators.com
 0.0.0.0 udrop.com
 0.0.0.0 uk-tweed-jackets.com
 0.0.0.0 ultimate-tech-products.myshopify.com
@@ -803,11 +813,13 @@
 0.0.0.0 uniswaplender.xyz
 0.0.0.0 uniswaplending.xyz
 0.0.0.0 uniswapnft.xyz
+0.0.0.0 uniswaps-v3.org
 0.0.0.0 uniswapstake.xyz
 0.0.0.0 uniswapstaking.xyz
 0.0.0.0 uniswaptoken.xyz
 0.0.0.0 uniswaptrading.xyz
 0.0.0.0 universityofqatarrectorate.godaddysites.com
+0.0.0.0 updatesnow.click
 0.0.0.0 upfilm.pl
 0.0.0.0 uplevelreward.com
 0.0.0.0 uprising.kip.pro
@@ -826,7 +838,6 @@
 0.0.0.0 vider.cc
 0.0.0.0 vider.com.pl
 0.0.0.0 vider.info.pl
-0.0.0.0 vider.online
 0.0.0.0 vindhuisdieren.com
 0.0.0.0 vinisay.com
 0.0.0.0 vip100.cc
@@ -842,10 +853,10 @@
 0.0.0.0 visumbuitenland.nl
 0.0.0.0 vizjer-pl.pl
 0.0.0.0 vizjer.com.pl
-0.0.0.0 vizjer.eu
 0.0.0.0 vod-tv.pl
 0.0.0.0 vod.film
 0.0.0.0 vodfix.pl
+0.0.0.0 vodlist.com
 0.0.0.0 volcomofficial.com
 0.0.0.0 voucheras.com
 0.0.0.0 w0-eg-d12-de-yd-nka-ne-rklkyazwo0.vercel.app
@@ -855,6 +866,7 @@
 0.0.0.0 wavetshirt.com
 0.0.0.0 wazofurniture.com
 0.0.0.0 weathly.com
+0.0.0.0 webvod.pl
 0.0.0.0 whbinder.com
 0.0.0.0 wikeb.com
 0.0.0.0 wintexfashions.com
@@ -897,12 +909,14 @@
 0.0.0.0 zalukaj.film
 0.0.0.0 zalukaj.info.pl
 0.0.0.0 zalukaj.io
+0.0.0.0 zalukaj.my
 0.0.0.0 zalukaj.site
 0.0.0.0 zalukaj.us
 0.0.0.0 zat.io
 0.0.0.0 zedbubble.com
 0.0.0.0 zerknij-tv.pl
 0.0.0.0 zerorolex.com
+0.0.0.0 zerowasteinitiative.com
 0.0.0.0 zhongda.info
 0.0.0.0 zlibrary.to
 0.0.0.0 zobaczfilm.com

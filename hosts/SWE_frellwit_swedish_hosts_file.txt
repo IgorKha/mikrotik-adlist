@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_17.txt
-! Version: 1.0.15.74
-! Last modified: 2026-11-22T06:20:04.711Z
+! Version: 1.0.15.77
+! Last modified: 2026-12-06T15:32:08.121Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 5c2aa979542c05cc40445705ff83e3292ef07b807c.nuid.imrworldwide.com
 0.0.0.0 38d9cb358a39997f9864cecf832b8d58884a6e067d.nuid.imrworldwide.com
@@ -213,7 +213,6 @@
 0.0.0.0 bilpolicydi.bytelab.dk
 0.0.0.0 biowebb-data.s3.amazonaws.com
 0.0.0.0 bitstarz.com
-0.0.0.0 bongeo.bonad.io
 0.0.0.0 booli.containers.piwik.pro
 0.0.0.0 booli-logger.prod.booli.se
 0.0.0.0 boost-cdn.manatee.dk
@@ -411,7 +410,6 @@
 0.0.0.0 delivery.adten.eu
 0.0.0.0 des.smartclip.net
 0.0.0.0 dev.visualwebsiteoptimizer.com
-0.0.0.0 di.insplanet.com
 0.0.0.0 digidip.net
 0.0.0.0 digitalaudience.io
 0.0.0.0 digitaliseringsinitiativet.se
@@ -457,14 +455,12 @@
 0.0.0.0 exitintel.com
 0.0.0.0 expo.ads.ramsalt.com
 0.0.0.0 ext.track.tappx.com
-0.0.0.0 extern.prisjakt.nu
 0.0.0.0 external.reseguiden.se
 0.0.0.0 ezodn.com
 0.0.0.0 ezoicanalytics.com
 0.0.0.0 f.convertkit.com
 0.0.0.0 faro-collector-prod-eu-west-0.grafana.net
 0.0.0.0 fastlane.rubiconproject.com
-0.0.0.0 feed.aservice.tools
 0.0.0.0 feedads.feedblitz.com
 0.0.0.0 findbetterresults.com
 0.0.0.0 flag.lab.eu.amplitude.com
@@ -527,7 +523,6 @@
 0.0.0.0 idpt.360yield.com
 0.0.0.0 images.passendo.com
 0.0.0.0 images-ads.aland.com
-0.0.0.0 img.ascontentcloud.com
 0.0.0.0 img.upsales.com
 0.0.0.0 img06.en25.com
 0.0.0.0 imp.tradedoubler.com
@@ -595,7 +590,6 @@
 0.0.0.0 loadr.exelator.com
 0.0.0.0 log.cookieyes.com
 0.0.0.0 log.medietall.no
-0.0.0.0 logs.spilgames.com
 0.0.0.0 logx.optimizely.com
 0.0.0.0 log-api.newrelic.com
 0.0.0.0 look.ufinkln.com
@@ -710,7 +704,6 @@
 0.0.0.0 publish-int.se
 0.0.0.0 pushcrew.com
 0.0.0.0 push-notifications.top
-0.0.0.0 pxl.host
 0.0.0.0 r.existenz.se
 0.0.0.0 r1.ddlnk.net
 0.0.0.0 rabble-res.cloudinary.com
@@ -743,6 +736,7 @@
 0.0.0.0 royapp.com
 0.0.0.0 rpofsweden.com
 0.0.0.0 rpofsweden.se
+0.0.0.0 rqs.eurocampings.se
 0.0.0.0 rtax.criteo.com
 0.0.0.0 rumcdn.geoedge.be
 0.0.0.0 rum-collector-2.pingdom.net
@@ -750,6 +744,7 @@
 0.0.0.0 rum-reporter-prod.exp.bn.nr
 0.0.0.0 rum-static.pingdom.net
 0.0.0.0 runtnc.net
+0.0.0.0 rytics.eurocampings.se
 0.0.0.0 s.cartbooster.io
 0.0.0.0 s.moatads.com
 0.0.0.0 s.ntv.io
@@ -914,10 +909,10 @@
 0.0.0.0 telemetric.dk
 0.0.0.0 telemetry.bambuser.io
 0.0.0.0 telemetry.seenthis.io
+0.0.0.0 thomann.clickfire.de
 0.0.0.0 ti.tradetracker.net
 0.0.0.0 tm.tradetracker.net
 0.0.0.0 to.getnitropack.com
-0.0.0.0 tools.ascontentcloud.com
 0.0.0.0 tools.tradedoubler.com
 0.0.0.0 toppmarkensverige.com
 0.0.0.0 tourn.co
@@ -1106,6 +1101,7 @@
 0.0.0.0 webstats.100procent.com
 0.0.0.0 web-analytics.ica.se
 0.0.0.0 web-sdk.smartlook.com
+0.0.0.0 widget.clickfire.io
 0.0.0.0 widget.lifeinside.io
 0.0.0.0 widgets.ad.style
 0.0.0.0 widgets.getsitecontrol.com
@@ -1127,7 +1123,6 @@
 0.0.0.0 www.adsnet.se
 0.0.0.0 www.alphalete.com.se
 0.0.0.0 www.anrdoezrs.net
-0.0.0.0 www.aservice.tools
 0.0.0.0 www.awin1.com
 0.0.0.0 www.awltovhc.com
 0.0.0.0 www.blogtoplist.se

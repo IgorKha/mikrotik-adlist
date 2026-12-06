@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt
-! Version: 1.0.0.22
-! Last modified: 2026-11-22T06:20:02.497Z
+! Version: 1.0.0.23
+! Last modified: 2026-12-06T15:32:07.252Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 cstat.g.aaplimg.com
 0.0.0.0 diagassets.g.aaplimg.com
@@ -13,7 +13,6 @@
 0.0.0.0 prod-event-relay-sports-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-stocks-api.v.aaplimg.com
 0.0.0.0 prod-event-relay-weather-api.v.aaplimg.com
-0.0.0.0 prod-event-relay-web-api.v.aaplimg.com
 0.0.0.0 prod-iwork-events.v.aaplimg.com
 0.0.0.0 prod-news-notification-events.v.aaplimg.com
 0.0.0.0 securemetrics.v.aaplimg.com
@@ -81,12 +80,7 @@
 0.0.0.0 xp.apple.com
 0.0.0.0 xp-cdn.apple.com
 0.0.0.0 feedbackws.fe.apple-dns.cn
-0.0.0.0 feedbackws.fe.apple-dns.net
 0.0.0.0 feedbackws.fe2.apple-dns.net
-0.0.0.0 books-analytics-events.news.apple-dns.net
-0.0.0.0 notes-analytics-events.news.apple-dns.net
-0.0.0.0 stocks-analytics-events.news.apple-dns.net
-0.0.0.0 weather-analytics-events.news.apple-dns.net
 0.0.0.0 me.apple-dns.net
 0.0.0.0 cstat.cdn-apple.com
 0.0.0.0 securemetrics.apple.com.cn

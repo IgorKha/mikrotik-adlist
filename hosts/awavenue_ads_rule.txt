@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_53.txt
-! Version: 1.0.15.87
-! Last modified: 2026-11-22T06:19:49.427Z
+! Version: 1.0.15.88
+! Last modified: 2026-12-06T15:31:56.875Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 1500020991.vodplayer.wxamedia.com
 0.0.0.0 1500022744.vodplayer.wxamedia.com
@@ -627,7 +627,6 @@
 0.0.0.0 p2pupdate.gamedl.qq.com
 0.0.0.0 p2pupgrade.gamedl.qq.com
 0.0.0.0 p3-lm.adkwai.com
-0.0.0.0 p3-tt.byteimg.com
 0.0.0.0 p66-ad.adkwai.com
 0.0.0.0 pagead2.googlesyndication.com
 0.0.0.0 pangolin-sdk-toutiao-b.com

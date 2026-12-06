@@ -1,7 +1,8 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_3.txt
-! Version: 1.0.18.28
-! Last modified: 2026-11-22T06:19:43.436Z
+! Version: 1.0.18.47
+! Last modified: 2026-12-06T15:31:52.148Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
+0.0.0.0 1-1ads.com
 0.0.0.0 101com.com
 0.0.0.0 180hits.de
 0.0.0.0 180searchassistant.com
@@ -35,8 +36,10 @@
 0.0.0.0 7bpeople.com
 0.0.0.0 7cnq.net
 0.0.0.0 82o9v830.com
+0.0.0.0 914trk.com
 0.0.0.0 a-ads.com
 0.0.0.0 a.bestcontentfood.top
+0.0.0.0 a.gdfsnt.com
 0.0.0.0 a.mktw.net
 0.0.0.0 a.sakh.com
 0.0.0.0 a.ucoz.net
@@ -322,7 +325,6 @@
 0.0.0.0 adreporting.com
 0.0.0.0 adrevolver.com
 0.0.0.0 adriver.ru
-0.0.0.0 adrolays.de
 0.0.0.0 adrotate.de
 0.0.0.0 adrotic.girlonthenet.com
 0.0.0.0 adrta.com
@@ -595,15 +597,20 @@
 0.0.0.0 ads180.com
 0.0.0.0 ads2.contentabc.com
 0.0.0.0 ads2.femmefab.nl
+0.0.0.0 ads2.gamecity.net
 0.0.0.0 ads2.virtual-nights.com
 0.0.0.0 ads2.xnet.cz
 0.0.0.0 ads2004.treiberupdate.de
 0.0.0.0 ads24h.net
 0.0.0.0 ads3-adnow.com
+0.0.0.0 ads3.gamecity.net
 0.0.0.0 ads3.virtual-nights.com
+0.0.0.0 ads4.gamecity.net
 0.0.0.0 ads4.virtual-nights.com
 0.0.0.0 ads4homes.com
 0.0.0.0 ads5.virtual-nights.com
+0.0.0.0 ads6.gamecity.net
+0.0.0.0 ads7.gamecity.net
 0.0.0.0 adsafeprotected.com
 0.0.0.0 adsatt.abc.starwave.com
 0.0.0.0 adsatt.abcnews.starwave.com
@@ -660,6 +667,7 @@
 0.0.0.0 adserver.omroepzeeland.nl
 0.0.0.0 adserver.pampa.com.br
 0.0.0.0 adserver.piksel.mk
+0.0.0.0 adserver.pl
 0.0.0.0 adserver.portugalmail.net
 0.0.0.0 adserver.pressboard.ca
 0.0.0.0 adserver.sanomawsoy.fi
@@ -672,6 +680,8 @@
 0.0.0.0 adserver.virginmedia.com
 0.0.0.0 adserver.waggonerguide.com
 0.0.0.0 adserver01.de
+0.0.0.0 adserver1-images.backbeatmedia.com
+0.0.0.0 adserver1.backbeatmedia.com
 0.0.0.0 adserverplus.com
 0.0.0.0 adserverpub.com
 0.0.0.0 adserversolutions.com
@@ -815,6 +825,7 @@
 0.0.0.0 afraidlanguage.com
 0.0.0.0 agencysignals.com
 0.0.0.0 agkn.com
+0.0.0.0 agt.p.360.cn
 0.0.0.0 ah-ha.com
 0.0.0.0 ahalogy.com
 0.0.0.0 aheadday.com
@@ -848,6 +859,7 @@
 0.0.0.0 analytics.algoepico.net
 0.0.0.0 analytics.bitrix.info
 0.0.0.0 analytics.cloudron.io
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.ext.go-tellm.com
 0.0.0.0 analytics.google.com
 0.0.0.0 analytics.htmedia.in
@@ -960,7 +972,6 @@
 0.0.0.0 b.videoamp.com
 0.0.0.0 b3.videoamp.com
 0.0.0.0 ba.afl.rakuten.co.jp
-0.0.0.0 backbeatmedia.com
 0.0.0.0 backtension.com
 0.0.0.0 bagave.com
 0.0.0.0 bagsurprise.com
@@ -991,6 +1002,7 @@
 0.0.0.0 banners.adultfriendfinder.com
 0.0.0.0 banners.amigos.com
 0.0.0.0 banners.asiafriendfinder.com
+0.0.0.0 banners.babylon-x.com
 0.0.0.0 banners.bol.com.br
 0.0.0.0 banners.cams.com
 0.0.0.0 banners.czi.cz
@@ -1037,6 +1049,7 @@
 0.0.0.0 benefits.sovendus.com
 0.0.0.0 benfly.net
 0.0.0.0 berp.com
+0.0.0.0 berrytots.com
 0.0.0.0 bespoke.iln8.net
 0.0.0.0 bestboundary.com
 0.0.0.0 bestbuy.7tiv.net
@@ -1080,7 +1093,6 @@
 0.0.0.0 blueconic.net
 0.0.0.0 bluekai.com
 0.0.0.0 bluelithium.com
-0.0.0.0 bluenest.net
 0.0.0.0 bluewhaleweb.com
 0.0.0.0 blushingbeast.com
 0.0.0.0 blushingbread.com
@@ -1125,6 +1137,7 @@
 0.0.0.0 bubblyaction.com
 0.0.0.0 buddycanvas.com
 0.0.0.0 bugpuk.ru
+0.0.0.0 bullseye.backbeatmedia.com
 0.0.0.0 buysellads.com
 0.0.0.0 buzzonclick.com
 0.0.0.0 bwp.download.com
@@ -1143,6 +1156,7 @@
 0.0.0.0 calypsocapsule.com
 0.0.0.0 campaign.bharatmatrimony.com
 0.0.0.0 caniamedia.com
+0.0.0.0 capablepotato.com
 0.0.0.0 capitalopera.com
 0.0.0.0 capriciouscorn.com
 0.0.0.0 captainbicycle.com
@@ -1172,7 +1186,6 @@
 0.0.0.0 causecherry.com
 0.0.0.0 cautiouscredit.com
 0.0.0.0 cbanners.virtuagirlhd.com
-0.0.0.0 cbzxy.com
 0.0.0.0 cdn.bannerflow.com
 0.0.0.0 cdn.branch.io
 0.0.0.0 cdn.freshmarketer.com
@@ -1254,7 +1267,6 @@
 0.0.0.0 click.uber.com
 0.0.0.0 click.v.visionlab.es
 0.0.0.0 click2freemoney.com
-0.0.0.0 click4.pro
 0.0.0.0 clickadddilla.com
 0.0.0.0 clickadu.io
 0.0.0.0 clickadz.com
@@ -1265,6 +1277,7 @@
 0.0.0.0 clickbrokers.com
 0.0.0.0 clickcease.com
 0.0.0.0 clickdensity.com
+0.0.0.0 clickedyclick.com
 0.0.0.0 clickfuse.com
 0.0.0.0 clickhereforcellphones.com
 0.0.0.0 clickngo.top
@@ -1386,7 +1399,6 @@
 0.0.0.0 cpx.to
 0.0.0.0 cpxinteractive.com
 0.0.0.0 cqcounter.com
-0.0.0.0 crabbychin.com
 0.0.0.0 craktraffic.com
 0.0.0.0 crashchance.com
 0.0.0.0 crashlytics.com
@@ -1646,6 +1658,7 @@
 0.0.0.0 feelwarmth.com
 0.0.0.0 femalecook.com
 0.0.0.0 fenxi.com
+0.0.0.0 fhvfd.com
 0.0.0.0 figsprotein.com
 0.0.0.0 figurehunter.net
 0.0.0.0 fillthemap.com
@@ -1692,10 +1705,10 @@
 0.0.0.0 freepay.com
 0.0.0.0 freestats.com
 0.0.0.0 freestats.tv
+0.0.0.0 freewebcounter.com
 0.0.0.0 freewheel.com
 0.0.0.0 freewheel.tv
 0.0.0.0 freezingbuilding.com
-0.0.0.0 frequentflesh.com
 0.0.0.0 freshrelevance.com
 0.0.0.0 fronttoad.com
 0.0.0.0 frtyj.com
@@ -1770,6 +1783,7 @@
 0.0.0.0 gothamads.com
 0.0.0.0 gotraffic.net
 0.0.0.0 gp.dejanews.com
+0.0.0.0 grammarbaby.com
 0.0.0.0 grandfatherguitar.com
 0.0.0.0 granlite.com
 0.0.0.0 grapeshot.co.uk
@@ -1794,7 +1808,6 @@
 0.0.0.0 hamsterspot.com
 0.0.0.0 handsomehose.com
 0.0.0.0 handyfireman.com
-0.0.0.0 handyincrease.com
 0.0.0.0 haplesshydrant.com
 0.0.0.0 harrenmedia.com
 0.0.0.0 harrenmedianetwork.com
@@ -1833,6 +1846,7 @@
 0.0.0.0 hits.theguardian.com
 0.0.0.0 hits4me.com
 0.0.0.0 hitslink.com
+0.0.0.0 hittail.com
 0.0.0.0 hlok.qertewrt.com
 0.0.0.0 hocgeese.com
 0.0.0.0 hollowafterthought.com
@@ -1868,6 +1882,7 @@
 0.0.0.0 i305175.net
 0.0.0.0 ia.iinfo.cz
 0.0.0.0 iad.anm.co.uk
+0.0.0.0 iadnet.com
 0.0.0.0 ibillboard.com
 0.0.0.0 icptrack.com
 0.0.0.0 icywinter.com
@@ -2306,6 +2321,7 @@
 0.0.0.0 nappyattack.com
 0.0.0.0 nappyneck.com
 0.0.0.0 nastydollars.com
+0.0.0.0 native123.com
 0.0.0.0 nativeroll.tv
 0.0.0.0 navegg.com
 0.0.0.0 navigator.io
@@ -2436,6 +2452,7 @@
 0.0.0.0 orionember.com
 0.0.0.0 ota.cartrawler.com
 0.0.0.0 otheve.beacon.qq.com
+0.0.0.0 otidapi.com
 0.0.0.0 otto-images.developershed.com
 0.0.0.0 ourdreamstaticpages.pages.dev
 0.0.0.0 outbrain.com
@@ -2459,6 +2476,7 @@
 0.0.0.0 pageranktop.com
 0.0.0.0 painstakingpickle.com
 0.0.0.0 paleleaf.com
+0.0.0.0 pangle.io
 0.0.0.0 panickypancake.com
 0.0.0.0 panoramicplane.com
 0.0.0.0 parachutehome.sjv.io
@@ -2791,6 +2809,7 @@
 0.0.0.0 s.adroll.com
 0.0.0.0 s.appreports.net
 0.0.0.0 s.dmmew.com
+0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s.uuidksinc.net
 0.0.0.0 s20dh7e9dh.com
 0.0.0.0 s2d6.com
@@ -2827,6 +2846,7 @@
 0.0.0.0 searchmarketing.com
 0.0.0.0 searchramp.com
 0.0.0.0 secre.jp
+0.0.0.0 secretnot.com
 0.0.0.0 secretspiders.com
 0.0.0.0 secure.webconnect.net
 0.0.0.0 securedopen-bp.com
@@ -2849,6 +2869,7 @@
 0.0.0.0 servedbyopenx.com
 0.0.0.0 servethis.com
 0.0.0.0 services.hearstmags.com
+0.0.0.0 session-replay.browser-intake-datadoghq.com
 0.0.0.0 session.bugsnag.kindle.amazon.dev
 0.0.0.0 sessioncam.com
 0.0.0.0 sexcounter.com
@@ -3067,6 +3088,7 @@
 0.0.0.0 swankysquare.com
 0.0.0.0 swingslip.com
 0.0.0.0 swordgoose.com
+0.0.0.0 synctrack.io
 0.0.0.0 synonymoussticks.com
 0.0.0.0 systemssummit.com
 0.0.0.0 t.bawafx.com
@@ -3083,7 +3105,6 @@
 0.0.0.0 t.marketing.goindigo.in
 0.0.0.0 t.mmtrkr.com
 0.0.0.0 t.nc0.co
-0.0.0.0 t.news.browns-restaurants.co.uk
 0.0.0.0 t.notif-colissimo-laposte.info
 0.0.0.0 t.pie.org
 0.0.0.0 t.podcast.co
@@ -3104,7 +3125,6 @@
 0.0.0.0 tagtoo.com
 0.0.0.0 tailsweep.com
 0.0.0.0 tailsweep.se
-0.0.0.0 takethatad.com
 0.0.0.0 tamgrt.com
 0.0.0.0 tangibleteam.com
 0.0.0.0 tangyamount.com
@@ -3150,6 +3170,7 @@
 0.0.0.0 theadhost.com
 0.0.0.0 theadsparks.com
 0.0.0.0 thebicyclehut.com
+0.0.0.0 thebugs.ws
 0.0.0.0 thecrazychili.com
 0.0.0.0 themangotea.com
 0.0.0.0 themoneytizer.com
@@ -3169,12 +3190,12 @@
 0.0.0.0 tics.techdirt.com
 0.0.0.0 tidaltv.com
 0.0.0.0 tidysprite.com
+0.0.0.0 timeprince.com
 0.0.0.0 tinybar.com
 0.0.0.0 tinybluewhale.com
 0.0.0.0 tinytendency.com
 0.0.0.0 tiresomethunder.com
 0.0.0.0 tkbo.com
-0.0.0.0 tls.telemetry.swe.quicinc.com
 0.0.0.0 tlvmedia.com
 0.0.0.0 tm.br.de
 0.0.0.0 tnkexchange.com
@@ -3235,12 +3256,14 @@
 0.0.0.0 tracker.cdnbye.com
 0.0.0.0 tracker.colatv88xb.cc
 0.0.0.0 tracker.icerocket.com
+0.0.0.0 tracker.metricool.com
 0.0.0.0 tracker.mmdlv.it
 0.0.0.0 tracker.optin-lead.com
 0.0.0.0 tracker.samplicio.us
 0.0.0.0 tracking.adstrategysites.com
 0.0.0.0 tracking.casheddy.com
 0.0.0.0 tracking.cybertips.uk
+0.0.0.0 tracking.effinity.fr
 0.0.0.0 tracking.epicgames.com
 0.0.0.0 tracking.gauchosurf.com
 0.0.0.0 tracking.hostgator.com
@@ -3327,6 +3350,7 @@
 0.0.0.0 tynt.com
 0.0.0.0 typicalteeth.com
 0.0.0.0 tyroo.com
+0.0.0.0 uads.cc
 0.0.0.0 uarating.com
 0.0.0.0 ucfunnel.com
 0.0.0.0 udkcrj.com
@@ -3342,6 +3366,7 @@
 0.0.0.0 understoodocean.com
 0.0.0.0 undertone.com
 0.0.0.0 unidentifiedanalytics.web.app
+0.0.0.0 unifybots.com
 0.0.0.0 unloadyourself.com
 0.0.0.0 unruly.co
 0.0.0.0 unrulymedia.com
@@ -3454,7 +3479,6 @@
 0.0.0.0 widget.privy.com
 0.0.0.0 widgets.teads-xo.com
 0.0.0.0 wikia-ads.wikia.com
-0.0.0.0 wikiquotations.com
 0.0.0.0 win.iqm.com
 0.0.0.0 window.nixnet.cz
 0.0.0.0 wintricksbanner.googlepages.com

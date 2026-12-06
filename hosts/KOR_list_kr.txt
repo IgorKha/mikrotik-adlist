@@ -1,7 +1,8 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_25.txt
-! Version: 1.0.15.87
-! Last modified: 2026-11-22T06:20:05.565Z
+! Version: 1.0.15.88
+! Last modified: 2026-12-06T15:32:09.150Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
+0.0.0.0 elementunit.com
 0.0.0.0 mixtower.net
 0.0.0.0 adflow.kr
 0.0.0.0 go.trvdp.com
