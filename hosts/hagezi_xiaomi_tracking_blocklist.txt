@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_60.txt
-! Version: 1.0.15.13
-! Last modified: 2026-12-06T15:32:06.753Z
+! Version: 1.0.15.14
+! Last modified: 2026-12-13T21:16:49.397Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 traffic-media.co.uk
 0.0.0.0 mistat.india.xiaomi.com.edgesuite.net
@@ -94,8 +94,6 @@
 0.0.0.0 cdn1.static.home.miui.com
 0.0.0.0 api.accelerator.intl.miui.com
 0.0.0.0 api.aurogon.intl.miui.com
-0.0.0.0 activity.browser.intl.miui.com
-0.0.0.0 api.browser.intl.miui.com
 0.0.0.0 hot.browser.intl.miui.com
 0.0.0.0 r.browser.intl.miui.com
 0.0.0.0 api.brs.intl.miui.com
@@ -126,12 +124,6 @@
 0.0.0.0 miui-l7-data-other-c3.pt.miui.com
 0.0.0.0 adv.l7.34.sec.miui.com
 0.0.0.0 nginx.34.sec.miui.com
-0.0.0.0 analytics.ff.avast.sec.miui.com
-0.0.0.0 apkrep.ff.avast.sec.miui.com
-0.0.0.0 au.ff.avast.sec.miui.com
-0.0.0.0 auth.ff.avast.sec.miui.com
-0.0.0.0 ip-info.ff.avast.sec.miui.com
-0.0.0.0 streamback.ff.avast.sec.miui.com
 0.0.0.0 cse.avlyun.sec.miui.com
 0.0.0.0 log-abroad.avlyun.sec.miui.com
 0.0.0.0 logupdate.avlyun.sec.miui.com
@@ -141,7 +133,6 @@
 0.0.0.0 srv.greenguard.sec.miui.com
 0.0.0.0 app.greengurad.sec.miui.com
 0.0.0.0 info.analysis.kp.sec.miui.com
-0.0.0.0 r.sg.sec.miui.com
 0.0.0.0 adv.sec.miui.com
 0.0.0.0 api.sec.miui.com
 0.0.0.0 cdna.sec.miui.com
@@ -153,12 +144,9 @@
 0.0.0.0 flow.sec.miui.com
 0.0.0.0 gamebox.sec.miui.com
 0.0.0.0 mazu.sec.miui.com
-0.0.0.0 nav.sec.miui.com
 0.0.0.0 p.sec.miui.com
-0.0.0.0 pmir.sec.miui.com
 0.0.0.0 port.sec.miui.com
 0.0.0.0 proxy.sec.miui.com
-0.0.0.0 sentry.sec.miui.com
 0.0.0.0 srv.sec.miui.com
 0.0.0.0 transfer.sec.miui.com
 0.0.0.0 xlmc.sec.miui.com
@@ -207,22 +195,13 @@
 0.0.0.0 o2o.api.xiaomi.com
 0.0.0.0 shoes.app-xae.xiaomi.com
 0.0.0.0 mon.be.xiaomi.com
-0.0.0.0 sentry.be.xiaomi.com
 0.0.0.0 image.box.xiaomi.com
 0.0.0.0 package.box.xiaomi.com
 0.0.0.0 bgp.fe01.c3.xiaomi.com
 0.0.0.0 api.developer.xiaomi.com
 0.0.0.0 api.device.xiaomi.net
-0.0.0.0 extranet.c3.miui-l7-feedback.1irknwwveg.elb.xiaomi.com
 0.0.0.0 extranet.c3.feedback.2ddfrkx42q.elb.xiaomi.com
-0.0.0.0 extranet.eu-east-1.miui-l7-feedback.c7qiwffdmn.elb.xiaomi.com
-0.0.0.0 extranet.ap-southeast-1.miui-l7-feedback.d6ocem01vo.elb.xiaomi.com
-0.0.0.0 intranet.c3.bigdata-l7-trackservice.eup4xvxeqr.elb.xiaomi.com
-0.0.0.0 extranet.eu-east-1.miui-l7-feedback.fvlyh0lisv.elb.xiaomi.com
 0.0.0.0 extranet.ap-south-1.miui-l7-feedback.gualne84bg.elb.xiaomi.com
-0.0.0.0 extranet.c4.miui-l7-feedback.izsagsovue.elb.xiaomi.com
-0.0.0.0 extranet.c3.bigdata-l7-trackservice.nbnpzmfyom.elb.xiaomi.com
-0.0.0.0 extranet.c4.miui-l7-feedback.q2fo3bs76f.elb.xiaomi.com
 0.0.0.0 extranet.ap-southeast-1.miui-l7-feedback.qkou0akepj.elb.xiaomi.com
 0.0.0.0 extranet.ap-southeast-1.miui-l7-feedback.s3hawgekth.elb.xiaomi.com
 0.0.0.0 extranet.c3.bigdata-l7-dp-lan.x0x8wmy6im.elb.xiaomi.com
@@ -274,7 +253,6 @@
 0.0.0.0 th-miuilog.sms.intl.xiaomi.com
 0.0.0.0 tr-miuilog.sms.intl.xiaomi.com
 0.0.0.0 vn-miuilog.sms.intl.xiaomi.com
-0.0.0.0 sec-cdn.static.intl.xiaomi.net
 0.0.0.0 ad.intl.xiaomi.com
 0.0.0.0 mistat.intl.xiaomi.com
 0.0.0.0 sdkconfig.intl.xiaomi.com
@@ -304,20 +282,11 @@
 0.0.0.0 invoice.netroam.mihome.xiaomi.net
 0.0.0.0 file.cdn.mvideo.xiaomi.com
 0.0.0.0 image.cdn.mvideo.xiaomi.com
-0.0.0.0 staging.appapi.n.xiaomi.com
-0.0.0.0 dev.staging.api.developer.n.xiaomi.com
 0.0.0.0 dev.market.n.xiaomi.com
 0.0.0.0 staging.market.n.xiaomi.com
-0.0.0.0 api.account.preview.n.xiaomi.net
-0.0.0.0 micloudevents.preview.n.xiaomi.com
 0.0.0.0 dev.api.zhuti.n.xiaomi.com
-0.0.0.0 staging.api.zhuti.n.xiaomi.com
-0.0.0.0 logs.n.xiaomi.com
-0.0.0.0 mon.n.xiaomi.com
-0.0.0.0 report.n.xiaomi.com
 0.0.0.0 11-c3.bigdata.ctc.neo.xiaomi.com
 0.0.0.0 5-c3.bigdata.ctc.neo.xiaomi.com
-0.0.0.0 tj1.staging.nfcpay.xiaomi.com
 0.0.0.0 appstore.cdn.pandora.xiaomi.com
 0.0.0.0 gallery.cdn.pandora.xiaomi.com
 0.0.0.0 image.cdn.pandora.xiaomi.com
@@ -340,12 +309,10 @@
 0.0.0.0 c3mini.pandora.xiaomi.com
 0.0.0.0 comc4l7.pandora.xiaomi.com
 0.0.0.0 de.pandora.xiaomi.com
-0.0.0.0 dvb.pandora.xiaomi.com
 0.0.0.0 gstat.pandora.xiaomi.com
 0.0.0.0 lg-bgp-misc.pandora.xiaomi.com
 0.0.0.0 mantual.pandora.xiaomi.com
 0.0.0.0 mi4crawler.pandora.xiaomi.com
-0.0.0.0 milink.pandora.xiaomi.com
 0.0.0.0 misc.pandora.xiaomi.com
 0.0.0.0 mishop.pandora.xiaomi.com
 0.0.0.0 mob.pandora.xiaomi.com
@@ -359,24 +326,11 @@
 0.0.0.0 tvepg.pandora.xiaomi.com
 0.0.0.0 upgrade.pandora.xiaomi.com
 0.0.0.0 w.pandora.xiaomi.com
-0.0.0.0 tj1.staging.pay.xiaomi.com
 0.0.0.0 tj1.stagingouter.pay.xiaomi.com
-0.0.0.0 tj1.test.pay.xiaomi.com
 0.0.0.0 sentry.pay.xiaomi.com
-0.0.0.0 tj1.staging.ins.pt.xiaomi.com
-0.0.0.0 tj1.master.pt.xiaomi.com
-0.0.0.0 tj1.staging.mifi.pt.xiaomi.com
-0.0.0.0 tj1.payment.pt.xiaomi.com
-0.0.0.0 monitor.scf.pt.xiaomi.com
-0.0.0.0 tj1.scf.pt.xiaomi.com
-0.0.0.0 tj1-new.scf.pt.xiaomi.com
 0.0.0.0 mibi.stat.pt.xiaomi.com
-0.0.0.0 staging.stat.pt.xiaomi.com
-0.0.0.0 bugreport.pt.xiaomi.com
 0.0.0.0 cdn-exp-sg-recommend.pt.xiaomi.com
-0.0.0.0 log.pt.xiaomi.com
 0.0.0.0 sentry.pt.xiaomi.com
-0.0.0.0 staging-analyze.pt.xiaomi.com
 0.0.0.0 sec.resource.xiaomi.net
 0.0.0.0 ad.rus.xiaomi.com
 0.0.0.0 mistat.rus.xiaomi.com
@@ -387,8 +341,6 @@
 0.0.0.0 a.union.xiaomi.com
 0.0.0.0 p.www.xiaomi.com
 0.0.0.0 stat.www.xiaomi.com
-0.0.0.0 console.admin.xmpush.xiaomi.com
-0.0.0.0 test.admin.xmpush.xiaomi.com
 0.0.0.0 api.xmpush.xiaomi.com
 0.0.0.0 callback.xmpush.xiaomi.com
 0.0.0.0 emq.xmpush.xiaomi.com

@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt
-! Version: 1.0.21.89
-! Last modified: 2026-12-06T15:32:18.415Z
+! Version: 1.0.21.97
+! Last modified: 2026-12-13T21:17:06.256Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 one4u.0lx.net
 0.0.0.0 ipfs.eth.aragon.network
@@ -73,7 +73,6 @@
 0.0.0.0 000free.us
 0.0.0.0 000nethost.com
 0.0.0.0 000space.com
-0.0.0.0 000webapp.com
 0.0.0.0 000webhost.com
 0.0.0.0 000webhost.info
 0.0.0.0 000webhostapp.com
@@ -188,7 +187,6 @@
 0.0.0.0 9down.com
 0.0.0.0 9gb.de
 0.0.0.0 9k.com
-0.0.0.0 9vpsta1.com
 0.0.0.0 a.gp
 0.0.0.0 a-loch.de
 0.0.0.0 a0001.net
@@ -216,11 +214,9 @@
 0.0.0.0 ac-page.com
 0.0.0.0 ac6.de
 0.0.0.0 admarketlocation.com
-0.0.0.0 aeonjp.shop
 0.0.0.0 aeza.network
 0.0.0.0 ag.gp
 0.0.0.0 ag0rcgwjv5.com
-0.0.0.0 airset.com
 0.0.0.0 al6.de
 0.0.0.0 alavps.com
 0.0.0.0 alboompro.com
@@ -245,10 +241,8 @@
 0.0.0.0 arrangiert.de
 0.0.0.0 asia.cm
 0.0.0.0 asia.gp
-0.0.0.0 asset-cdn.dev
 0.0.0.0 at.cr
 0.0.0.0 at.st
-0.0.0.0 atsnx.com
 0.0.0.0 atspace.biz
 0.0.0.0 atspace.com
 0.0.0.0 atspace.org
@@ -265,7 +259,6 @@
 0.0.0.0 b.gp
 0.0.0.0 b12sites.com
 0.0.0.0 b2b.lc
-0.0.0.0 bakoweb.com
 0.0.0.0 ballern.de
 0.0.0.0 bandungberita.com
 0.0.0.0 bappy.com
@@ -280,7 +273,6 @@
 0.0.0.0 betrunken.org
 0.0.0.0 bg.gp
 0.0.0.0 bget.ru
-0.0.0.0 bidiurl.com
 0.0.0.0 bigheadhosting.net
 0.0.0.0 bilder.lc
 0.0.0.0 billblett.com
@@ -292,7 +284,6 @@
 0.0.0.0 biz.tc
 0.0.0.0 blackapplehost.com
 0.0.0.0 blackblogs.org
-0.0.0.0 blatnet.com
 0.0.0.0 blinkweb.com
 0.0.0.0 blltly.com
 0.0.0.0 blog.lc
@@ -317,8 +308,6 @@
 0.0.0.0 blogspot.cz
 0.0.0.0 blogspot.de
 0.0.0.0 blogspot.dk
-0.0.0.0 blogspot.es
-0.0.0.0 blogspot.eu
 0.0.0.0 blogspot.fi
 0.0.0.0 blogspot.fr
 0.0.0.0 blogspot.gr
@@ -478,7 +467,6 @@
 0.0.0.0 ct.ws
 0.0.0.0 ct8.pl
 0.0.0.0 ctempurl.com
-0.0.0.0 curryfielddistribution.com
 0.0.0.0 cut.vin
 0.0.0.0 cutedrive.com
 0.0.0.0 cwqso.net
@@ -544,7 +532,6 @@
 0.0.0.0 edgeone.dev
 0.0.0.0 edoctransfer.com
 0.0.0.0 edu.eu
-0.0.0.0 educatorpage.com
 0.0.0.0 educatorpages.com
 0.0.0.0 efacturas.net
 0.0.0.0 eg.gp
@@ -576,7 +563,6 @@
 0.0.0.0 euro.lc
 0.0.0.0 europa.lc
 0.0.0.0 ev.de
-0.0.0.0 events-games.com
 0.0.0.0 ewp.live
 0.0.0.0 exactpages.com
 0.0.0.0 ez-sites.ws
@@ -599,7 +585,6 @@
 0.0.0.0 filedropper.com
 0.0.0.0 filelu.com
 0.0.0.0 files.bz
-0.0.0.0 fileurls.com
 0.0.0.0 filme.lc
 0.0.0.0 financecryptoworld.com
 0.0.0.0 firearms.com
@@ -666,9 +651,7 @@
 0.0.0.0 fun.pe
 0.0.0.0 fun5.de
 0.0.0.0 fw.bz
-0.0.0.0 fwb4me.us
 0.0.0.0 fwh.is
-0.0.0.0 gajukogyxywahu.com
 0.0.0.0 gakken.shop
 0.0.0.0 galeon.com
 0.0.0.0 game.lc
@@ -688,6 +671,7 @@
 0.0.0.0 godaddysites.com
 0.0.0.0 gofreeserve.com
 0.0.0.0 gomix.me
+0.0.0.0 googletagmanagers.com
 0.0.0.0 gr.gp
 0.0.0.0 gr.kg
 0.0.0.0 gr-site.com
@@ -705,7 +689,6 @@
 0.0.0.0 han.gl
 0.0.0.0 hanefra7bikiemta.com
 0.0.0.0 hardbin.com
-0.0.0.0 harise.shop
 0.0.0.0 hase.in
 0.0.0.0 hashnode.dev
 0.0.0.0 healthyemployee.me
@@ -724,6 +707,7 @@
 0.0.0.0 hostland.pro
 0.0.0.0 hot.lc
 0.0.0.0 hotfile.com
+0.0.0.0 hotmart.host
 0.0.0.0 hotshare.net
 0.0.0.0 hp.lc
 0.0.0.0 hpage.com
@@ -831,7 +815,6 @@
 0.0.0.0 konubinix.eu
 0.0.0.0 kortlink.dk
 0.0.0.0 kr.gp
-0.0.0.0 kraftonevent.com
 0.0.0.0 kre.cc
 0.0.0.0 kro.kr
 0.0.0.0 kulichki.net
@@ -906,7 +889,6 @@
 0.0.0.0 microsoftfiles.live
 0.0.0.0 migly.in
 0.0.0.0 mihanblog.com
-0.0.0.0 mindnmagick.com
 0.0.0.0 mirorii.com
 0.0.0.0 mit-wenig-geld.de
 0.0.0.0 mixh.jp
@@ -914,7 +896,6 @@
 0.0.0.0 mmm.page
 0.0.0.0 mobi.ps
 0.0.0.0 mobinteg.com
-0.0.0.0 moneyash.top
 0.0.0.0 moy.kr
 0.0.0.0 mp3.cr
 0.0.0.0 muf.mobi
@@ -969,7 +950,6 @@
 0.0.0.0 ngrok-free.dev
 0.0.0.0 nicepage.io
 0.0.0.0 nichesite.org
-0.0.0.0 nikoha.shop
 0.0.0.0 nl.gp
 0.0.0.0 nl.kg
 0.0.0.0 noads.biz
@@ -987,6 +967,8 @@
 0.0.0.0 o-r.kr
 0.0.0.0 of-love.de
 0.0.0.0 officialsitebuilder.com
+0.0.0.0 ogj.cc
+0.0.0.0 ohv.cc
 0.0.0.0 ohw.tf
 0.0.0.0 omas.in
 0.0.0.0 on.gp
@@ -1010,7 +992,6 @@
 0.0.0.0 opisial.com
 0.0.0.0 orgfree.com
 0.0.0.0 orgsites.com
-0.0.0.0 oundhertobeconsist.org
 0.0.0.0 over-blog.com
 0.0.0.0 own-free-website.com
 0.0.0.0 oyn.at
@@ -1080,8 +1061,6 @@
 0.0.0.0 r.gp
 0.0.0.0 r-e.kr
 0.0.0.0 radiola.club
-0.0.0.0 rapidshare.com
-0.0.0.0 rapidshare.de
 0.0.0.0 rapidshare.se
 0.0.0.0 ravencoinipfs-gateway.com
 0.0.0.0 re2.de
@@ -1185,7 +1164,6 @@
 0.0.0.0 sylu.cc
 0.0.0.0 sylu.net
 0.0.0.0 synergize.co
-0.0.0.0 systemsecurenow.icu
 0.0.0.0 t.gp
 0.0.0.0 t35.com
 0.0.0.0 talk4fun.net
@@ -1205,6 +1183,7 @@
 0.0.0.0 testingnow.me
 0.0.0.0 th.gp
 0.0.0.0 thd.cc
+0.0.0.0 the-finance-world.com
 0.0.0.0 thoughtlanes.net
 0.0.0.0 tiiny.host
 0.0.0.0 tiiny.io
@@ -1226,7 +1205,6 @@
 0.0.0.0 totalh.net
 0.0.0.0 toutbox.fr
 0.0.0.0 tr.gp
-0.0.0.0 trackfinanceworld.com
 0.0.0.0 transfer.sh
 0.0.0.0 trend.in
 0.0.0.0 tribalpages.com
@@ -1240,7 +1218,6 @@
 0.0.0.0 tutorial-blog.net
 0.0.0.0 tw.gp
 0.0.0.0 tw1.ru
-0.0.0.0 twilight.ws
 0.0.0.0 twilightparadox.com
 0.0.0.0 u.gp
 0.0.0.0 ua.gp
@@ -1306,7 +1283,6 @@
 0.0.0.0 voten.in
 0.0.0.0 vuzelia.com
 0.0.0.0 vz.lc
-0.0.0.0 w0of-woof.com
 0.0.0.0 w3s.link
 0.0.0.0 w3spaces.com
 0.0.0.0 wapka.club
