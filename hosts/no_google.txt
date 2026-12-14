@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_37.txt
 ! Version: 1.0.14.74
-! Last modified: 2026-12-06T15:32:02.228Z
+! Last modified: 2026-12-13T21:16:44.386Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 adgoogle.net
 0.0.0.0 crashlytics.com

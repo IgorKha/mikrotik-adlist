@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt
-! Version: 1.0.23.41
-! Last modified: 2026-12-06T15:32:17.898Z
+! Version: 1.0.23.45
+! Last modified: 2026-12-13T21:17:05.724Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 flexytalk.net
 0.0.0.0 vlc.de
@@ -131,7 +131,6 @@
 0.0.0.0 trackbyfast.com
 0.0.0.0 trfrc.com
 0.0.0.0 1ts11.top
-0.0.0.0 dating.hdxvideos.ru
 0.0.0.0 elevisions.biz
 0.0.0.0 harzfriends.de
 0.0.0.0 urtyert.com
@@ -160,11 +159,9 @@
 0.0.0.0 neighborhoodsluts.com
 0.0.0.0 internetspeedtracker.com
 0.0.0.0 system-update-new-2021.com
-0.0.0.0 download-app.net
 0.0.0.0 privatesinglesmeet.com
 0.0.0.0 readytosinglesmeet.com
 0.0.0.0 theshoparound.com
-0.0.0.0 trafempire.com
 0.0.0.0 iamnaughty.com
 0.0.0.0 iwantu.com
 0.0.0.0 buddygays.com
@@ -222,7 +219,6 @@
 0.0.0.0 makenoads.com
 0.0.0.0 family-simulators.io
 0.0.0.0 familyfornicate.com
-0.0.0.0 club-gagnant.online
 0.0.0.0 familycheaters.net
 0.0.0.0 register.blissfulltimes.com
 0.0.0.0 geheimerseitensprung.com
@@ -261,7 +257,6 @@
 0.0.0.0 latenightlovers.com
 0.0.0.0 clickrotate.net
 0.0.0.0 date2night.b-cdn.net
-0.0.0.0 ntfck.com
 0.0.0.0 malenirt.site
 0.0.0.0 one-new-message.com
 0.0.0.0 9ty1.com
@@ -308,7 +303,6 @@
 0.0.0.0 messagesafe.net
 0.0.0.0 msgsafe.net
 0.0.0.0 best4fuck.com
-0.0.0.0 stearndb.info
 0.0.0.0 kuaizip.com
 0.0.0.0 geekotg.com
 0.0.0.0 xiaobaixitong.com
@@ -387,13 +381,11 @@
 0.0.0.0 neptunclicks.com
 0.0.0.0 imgfil.com
 0.0.0.0 urlcod.com
-0.0.0.0 tiurll.com
 0.0.0.0 urlca.com
 0.0.0.0 psfmi.com
 0.0.0.0 mciun.com
 0.0.0.0 99box.com
 0.0.0.0 watchadsfree.com
-0.0.0.0 barlear.ru
 0.0.0.0 3utilities.com
 0.0.0.0 bafybeidzp4sgidm4rvsc32fofkhbz5bdotbekov4mnwzejakvnzhhohysa.ipfs.dweb.link
 0.0.0.0 r39-g003-h8ig0w-u8f0we8-fgw0rgf-0we880e-rhgth.obs.ap-southeast-2.myhuaweicloud.com
@@ -409,7 +401,6 @@
 0.0.0.0 itsaol.com
 0.0.0.0 qhigh.com
 0.0.0.0 almostmy.com
-0.0.0.0 erdfkhxrnanm.top
 0.0.0.0 sapjp.com
 0.0.0.0 toythieves.com
 0.0.0.0 rigidconcrete.ca
@@ -417,12 +408,9 @@
 0.0.0.0 ec2-13-230-253-66.ap-northeast-1.compute.amazonaws.com
 0.0.0.0 lcskincarecenter.com
 0.0.0.0 pichk.myqcloud.com
-0.0.0.0 jsdajp.click
 0.0.0.0 riseecore.site
-0.0.0.0 hcstore.vip
 0.0.0.0 arzaeterna.com
 0.0.0.0 ads.twitter.center
-0.0.0.0 divibase.xyz
 0.0.0.0 lincolnforestlakeproject.com
 0.0.0.0 safeageplan.link
 0.0.0.0 fanbox.help
@@ -470,14 +458,12 @@
 0.0.0.0 anj-whatsapp.com
 0.0.0.0 apibox-whatsapp.com
 0.0.0.0 apicloud-whatsapp.com
-0.0.0.0 apidev-whatsapp.com
 0.0.0.0 apiedge-whatsapp.com
 0.0.0.0 apihost-whatsapp.com
 0.0.0.0 apihub-whatsapp.com
 0.0.0.0 apilab-whatsapp.com
 0.0.0.0 apinet-whatsapp.com
 0.0.0.0 apinode-whatsapp.com
-0.0.0.0 apiops-whatsapp.com
 0.0.0.0 apisys-whatsapp.com
 0.0.0.0 appapi-whatsapp.com
 0.0.0.0 appcloud-whatsapp.com
@@ -579,7 +565,6 @@
 0.0.0.0 bor-whatsapp.com
 0.0.0.0 boxapp-whatsapp.com
 0.0.0.0 boxkit-whatsapp.com
-0.0.0.0 boxlab-whatsapp.com
 0.0.0.0 boxrun-whatsapp.com
 0.0.0.0 boxset-whatsapp.com
 0.0.0.0 boxuse-whatsapp.com
@@ -650,7 +635,6 @@
 0.0.0.0 cycle-whatsapp.com
 0.0.0.0 dbcache-whatsapp.com
 0.0.0.0 decode-whatsapp.com
-0.0.0.0 devapi-whatsapp.com
 0.0.0.0 devcloud-whatsapp.com
 0.0.0.0 devedge-whatsapp.com
 0.0.0.0 devhost-whatsapp.com
@@ -687,7 +671,6 @@
 0.0.0.0 hubbox-whatsapp.com
 0.0.0.0 hubkit-whatsapp.com
 0.0.0.0 hublab-whatsapp.com
-0.0.0.0 hubpro-whatsapp.com
 0.0.0.0 hubrun-whatsapp.com
 0.0.0.0 hubset-whatsapp.com
 0.0.0.0 ids-whatsapp.com
@@ -700,12 +683,9 @@
 0.0.0.0 kitapi-whatsapp.com
 0.0.0.0 kitapp-whatsapp.com
 0.0.0.0 kitdev-whatsapp.com
-0.0.0.0 kitrun-whatsapp.com
-0.0.0.0 kitset-whatsapp.com
 0.0.0.0 kitweb-whatsapp.com
 0.0.0.0 knife-whatsapp.com
 0.0.0.0 labapi-whatsapp.com
-0.0.0.0 labbox-whatsapp.com
 0.0.0.0 labkit-whatsapp.com
 0.0.0.0 labrun-whatsapp.com
 0.0.0.0 labuse-whatsapp.com
@@ -732,9 +712,7 @@
 0.0.0.0 nat-whatsapp.com
 0.0.0.0 netbox-whatsapp.com
 0.0.0.0 netlab-whatsapp.com
-0.0.0.0 netpro-whatsapp.com
 0.0.0.0 netset-whatsapp.com
-0.0.0.0 netsys-whatsapp.com
 0.0.0.0 netuse-whatsapp.com
 0.0.0.0 next-whatsapp.com
 0.0.0.0 nfdweb-whatsapp.com
@@ -749,10 +727,8 @@
 0.0.0.0 opsbox-whatsapp.com
 0.0.0.0 opshub-whatsapp.com
 0.0.0.0 opskit-whatsapp.com
-0.0.0.0 opsnet-whatsapp.com
 0.0.0.0 opsnode-whatsapp.com
 0.0.0.0 opspro-whatsapp.com
-0.0.0.0 opssec-whatsapp.com
 0.0.0.0 opsset-whatsapp.com
 0.0.0.0 orchestrator-whatsapp.com
 0.0.0.0 output-whatsapp.com
@@ -765,9 +741,7 @@
 0.0.0.0 pool-whatsapp.com
 0.0.0.0 prev-whatsapp.com
 0.0.0.0 pride-whatsapp.com
-0.0.0.0 prohub-whatsapp.com
 0.0.0.0 prokit-whatsapp.com
-0.0.0.0 prolab-whatsapp.com
 0.0.0.0 promise-whatsapp.com
 0.0.0.0 prompt-whatsapp.com
 0.0.0.0 proset-whatsapp.com
@@ -790,11 +764,9 @@
 0.0.0.0 rjxweb-whatsapp.com
 0.0.0.0 rule-whatsapp.com
 0.0.0.0 runapi-whatsapp.com
-0.0.0.0 runapp-whatsapp.com
 0.0.0.0 rundev-whatsapp.com
 0.0.0.0 runops-whatsapp.com
 0.0.0.0 runsec-whatsapp.com
-0.0.0.0 runuse-whatsapp.com
 0.0.0.0 sample-whatsapp.com
 0.0.0.0 schema-whatsapp.com
 0.0.0.0 scope-whatsapp.com
@@ -802,7 +774,6 @@
 0.0.0.0 seclab-whatsapp.com
 0.0.0.0 secnet-whatsapp.com
 0.0.0.0 secnode-whatsapp.com
-0.0.0.0 secops-whatsapp.com
 0.0.0.0 secpro-whatsapp.com
 0.0.0.0 secsys-whatsapp.com
 0.0.0.0 serverapi-whatsapp.com
@@ -812,7 +783,6 @@
 0.0.0.0 sessionnode-whatsapp.com
 0.0.0.0 setapp-whatsapp.com
 0.0.0.0 setdev-whatsapp.com
-0.0.0.0 setkit-whatsapp.com
 0.0.0.0 setrun-whatsapp.com
 0.0.0.0 setuse-whatsapp.com
 0.0.0.0 setweb-whatsapp.com
@@ -835,7 +805,6 @@
 0.0.0.0 syshub-whatsapp.com
 0.0.0.0 syskit-whatsapp.com
 0.0.0.0 syslab-whatsapp.com
-0.0.0.0 sysnet-whatsapp.com
 0.0.0.0 syspro-whatsapp.com
 0.0.0.0 table-whatsapp.com
 0.0.0.0 tcp-whatsapp.com
@@ -1006,8 +975,6 @@
 0.0.0.0 webkey-whatsapp.com
 0.0.0.0 japan-pairs.com
 0.0.0.0 vn-ku88.net
-0.0.0.0 galanzmotzjp.com
-0.0.0.0 downioads-japan.com
 0.0.0.0 cb-customa.com
 0.0.0.0 googlea.eu.cc
 0.0.0.0 webuzz.me
@@ -1043,12 +1010,10 @@
 0.0.0.0 goldenluck.jp
 0.0.0.0 happy468.net
 0.0.0.0 hi-a-so-bi.net
-0.0.0.0 himatalk77.net
 0.0.0.0 hope-for-shiningday.com
 0.0.0.0 hori-hori.xyz
 0.0.0.0 hp-dy.net
 0.0.0.0 hphp-dy.net
-0.0.0.0 i.redi-ana.jp
 0.0.0.0 i2019.jp
 0.0.0.0 ivy2241u.jp
 0.0.0.0 jamjamjam.biz
@@ -1061,7 +1026,6 @@
 0.0.0.0 lightn5.com
 0.0.0.0 lin-link.net
 0.0.0.0 link-service.net
-0.0.0.0 love-fit.jp
 0.0.0.0 love-letter-dm.com
 0.0.0.0 love-letter.info
 0.0.0.0 loveaholics.com
@@ -1082,8 +1046,6 @@
 0.0.0.0 on-glamour.xyz
 0.0.0.0 one-chan-love.love
 0.0.0.0 onega.jp
-0.0.0.0 onegaga.jp
-0.0.0.0 otonanona.jp
 0.0.0.0 oyasu-mi.tokyo
 0.0.0.0 piasukai.xyz
 0.0.0.0 plati-num.com
@@ -1129,7 +1091,6 @@
 0.0.0.0 gtir5die6sutngr.jpn.com
 0.0.0.0 iikanjiyanakanjide.wixsite.com
 0.0.0.0 makoto-in-room.wixsite.com
-0.0.0.0 moira-101.com
 0.0.0.0 nitr5eur6fjhtsw.jpn.com
 0.0.0.0 okai.work
 0.0.0.0 pdss3a1r.jp
@@ -1144,7 +1105,6 @@
 0.0.0.0 57zyazmk.jp
 0.0.0.0 a.tlineat.jp
 0.0.0.0 be-loaded.com
-0.0.0.0 doorway-of-guidance.com
 0.0.0.0 ed-blissful.com
 0.0.0.0 eika-akie220202.com
 0.0.0.0 ev-upstart.com
@@ -1224,7 +1184,6 @@
 0.0.0.0 mmlnc.net
 0.0.0.0 moelove.jp
 0.0.0.0 myocean.jp
-0.0.0.0 nakayama.chikarakosopower.com
 0.0.0.0 netsgram.com
 0.0.0.0 nextaex.com
 0.0.0.0 otakuplay.jp
@@ -1387,7 +1346,6 @@
 0.0.0.0 apppleheaddd.jp
 0.0.0.0 browser9182.web.fc2.com
 0.0.0.0 catchmetalk.com
-0.0.0.0 charecttorr.jp
 0.0.0.0 charm-n.com
 0.0.0.0 chesscheckersvariation.com
 0.0.0.0 club-house.link
@@ -1411,7 +1369,6 @@
 0.0.0.0 part-ner01.jp
 0.0.0.0 peachcafe.net
 0.0.0.0 poison-idea.com
-0.0.0.0 polaris-775.com
 0.0.0.0 rosaca-nina.net
 0.0.0.0 s-space.jp
 0.0.0.0 spiritual-leading.com
@@ -1496,7 +1453,6 @@
 0.0.0.0 sachikru7.com
 0.0.0.0 sachikru8.com
 0.0.0.0 kokocha.site
-0.0.0.0 dedestin0.jp
 0.0.0.0 legamee.jp
 0.0.0.0 miraiah.jp
 0.0.0.0 sen8senjya.jp
@@ -1523,14 +1479,12 @@
 0.0.0.0 altdorfer-niklaus.com
 0.0.0.0 lucky-star8.com
 0.0.0.0 koinik.net
-0.0.0.0 yurizono.com
 0.0.0.0 the-match.jp
 0.0.0.0 gtex3.com
 0.0.0.0 nice.par-even.com
 0.0.0.0 pr-0m.link
 0.0.0.0 wa-nago-wagona.com
 0.0.0.0 chi-yo-1807chiyo.com
-0.0.0.0 globalreward77.com
 0.0.0.0 jukukoi.jp
 0.0.0.0 jukukoi.me
 0.0.0.0 shareno1wish.net
@@ -1557,7 +1511,6 @@
 0.0.0.0 maiwa12.jp
 0.0.0.0 mat-chy.site
 0.0.0.0 me08mo.com
-0.0.0.0 meltiest.jp
 0.0.0.0 mem44.com
 0.0.0.0 merukore.jp
 0.0.0.0 moremoremail.net
@@ -1579,12 +1532,10 @@
 0.0.0.0 tokumeichatmail.net
 0.0.0.0 tsumatsuma.xyz
 0.0.0.0 olive-ft.jp
-0.0.0.0 az-l.com
 0.0.0.0 sm-bt.net
 0.0.0.0 sm-heaven.com
 0.0.0.0 smdotcom.com
 0.0.0.0 seselagi.com
-0.0.0.0 recipe000.tokyo
 0.0.0.0 ado.wish-best.com
 0.0.0.0 keiunkan.com
 0.0.0.0 pc.mt3sys.com
@@ -1595,10 +1546,8 @@
 0.0.0.0 papamagic.net
 0.0.0.0 hoshi-no-michibiki.com
 0.0.0.0 hoshi-no-michibiki.jp
-0.0.0.0 miracle.magic-connect.net
 0.0.0.0 million-vita128.com
 0.0.0.0 eb-nav.com
-0.0.0.0 global-riward77.com
 0.0.0.0 essence-one.net
 0.0.0.0 himegoto-time.com
 0.0.0.0 himegoto-time.jp
@@ -1677,7 +1626,6 @@
 0.0.0.0 lien-lienam.com
 0.0.0.0 rune-luna-moon.com
 0.0.0.0 ombrewa.space
-0.0.0.0 chosentalladvanced.com
 0.0.0.0 methodsbillboardssurface.com
 0.0.0.0 li-ke-lo-ve.com
 0.0.0.0 like-love.net
@@ -1773,9 +1721,6 @@
 0.0.0.0 irene-fortuna.com
 0.0.0.0 sws.smart-brain555.com
 0.0.0.0 baby-match.com
-0.0.0.0 opportunityforeigntoward.com
-0.0.0.0 dressedunlessround.com
-0.0.0.0 roundopportunityunless.com
 0.0.0.0 coc-gov.com
 0.0.0.0 michiakari.com
 0.0.0.0 michiakagi.com
@@ -1893,11 +1838,6 @@
 0.0.0.0 cf67ahu-mkooh.com
 0.0.0.0 kikon-match.co.jp
 0.0.0.0 pure-ppre-r.com
-0.0.0.0 dasikmonnb9.sbs
-0.0.0.0 jjiu3sqw.sbs
-0.0.0.0 kvgp201er.sbs
-0.0.0.0 osjdd4d.sbs
-0.0.0.0 w0sqoketsl.sbs
 0.0.0.0 glitter-2025.com
 0.0.0.0 alor1-j6g2t.com
 0.0.0.0 ik-v60jh3j.com
@@ -1927,7 +1867,6 @@
 0.0.0.0 tadaqyun.net
 0.0.0.0 5187.jp
 0.0.0.0 587.jp
-0.0.0.0 u65erdf-gre.com
 0.0.0.0 gentete.com
 0.0.0.0 fine-days.net
 0.0.0.0 abjp6579.tokyo
@@ -1994,17 +1933,13 @@
 0.0.0.0 zeroclu6.com
 0.0.0.0 njkgrwk-37hgw.com
 0.0.0.0 esrzqibdfpah-xeb.com
-0.0.0.0 xcvk.connectiamay-naat.com
 0.0.0.0 fanforus.com
 0.0.0.0 nhqueen.com
 0.0.0.0 asiavibe.com
 0.0.0.0 callyourdate.com
 0.0.0.0 japansdates.com
 0.0.0.0 kikon-link.com
-0.0.0.0 air-look-send.com
-0.0.0.0 air-we4.com
 0.0.0.0 care-rtu.com
-0.0.0.0 yus-air.com
 0.0.0.0 anatomicallylaborer.com
 0.0.0.0 anthemlazy.com
 0.0.0.0 approximatelylimitation.com
@@ -2048,7 +1983,6 @@
 0.0.0.0 misstooth456central.com
 0.0.0.0 whitenoise554popular.com
 0.0.0.0 worldwide012mental.com
-0.0.0.0 plan-smlp.com
 0.0.0.0 fortune-dojo.com
 0.0.0.0 fortunedojo.net
 0.0.0.0 kaiun-dojo.com
@@ -2058,7 +1992,6 @@
 0.0.0.0 fable-smile.com
 0.0.0.0 glad-uplifting.com
 0.0.0.0 grace-achieve.jp
-0.0.0.0 nimble-synth.com
 0.0.0.0 ethics-whisk.com
 0.0.0.0 please-zebra.com
 0.0.0.0 rating-shave.com
@@ -2277,6 +2210,7 @@
 0.0.0.0 donghocotatan.com
 0.0.0.0 goldendoghotel.com
 0.0.0.0 viruswarning*.web.core.windows.net
+0.0.0.0 cha2-d5cbaxdubjedcvef.a02.azurefd.net
 0.0.0.0 roykuashkimayo.
 0.0.0.0 toolsmastercracked.
 0.0.0.0 carrymedias.com
@@ -2288,7 +2222,6 @@
 0.0.0.0 great-fade.sbs
 0.0.0.0 re-captcha.xyz
 0.0.0.0 gtm-tools.xyz
-0.0.0.0 browseid.codes
 0.0.0.0 low-house.com
 0.0.0.0 ajvcu.cn
 0.0.0.0 vpu.baby
@@ -2310,29 +2243,18 @@
 0.0.0.0 interseq.at
 0.0.0.0 cloudflare-check.net
 0.0.0.0 lichsuvanhoa.net
-0.0.0.0 diabetescareth.com
-0.0.0.0 clickzona.net
 0.0.0.0 trackerredirect.online
-0.0.0.0 campaigntracker.icu
 0.0.0.0 entry-verifed-cdn.
 0.0.0.0 way-to-ai.com
-0.0.0.0 ikeymate.co.nz
-0.0.0.0 59na.com
 0.0.0.0 third-party.com
 0.0.0.0 precisionproving.com
 0.0.0.0 filedragonspire.com
-0.0.0.0 birelopater.top
 0.0.0.0 desorantpola.top
 0.0.0.0 koostergop.top
 0.0.0.0 montopera.top
 0.0.0.0 nezercert.top
-0.0.0.0 olvantrise.top
-0.0.0.0 prostevision.top
-0.0.0.0 repolander.top
-0.0.0.0 uirolader.top
 0.0.0.0 yolopander.top
 0.0.0.0 pentomorinexolentokarodarimexotavo.digital
-0.0.0.0 browse-cloud.codes
 0.0.0.0 encodelp.com
 0.0.0.0 securedoc.*.workers.dev
 0.0.0.0 microsoft-winupdate.com
@@ -2376,9 +2298,6 @@
 0.0.0.0 ets2.gr
 0.0.0.0 chromegoogle.cn
 0.0.0.0 muskusa.com
-0.0.0.0 sunperp.icu
-0.0.0.0 aster-dex.run
-0.0.0.0 optimism-lab.network
 0.0.0.0 xaiofficial.ai
 0.0.0.0 0x00000000000.substack.com
 0.0.0.0 etharticles.substack.com
@@ -2395,20 +2314,16 @@
 0.0.0.0 psh-static.b-cdn.net
 0.0.0.0 check-tl-
 0.0.0.0 cache.cloudswiftcdn.com
-0.0.0.0 cdn.metricastats.com
 0.0.0.0 cloud.edgerapidcdn.com
 0.0.0.0 content.gorapidcdn.com
 0.0.0.0 content.streamfastcdn.com
 0.0.0.0 fast.quickcontentnetwork.com
-0.0.0.0 ga.cdzanalytics.com
-0.0.0.0 gll.metricaga.com
 0.0.0.0 host.gsslcloud.com
 0.0.0.0 metrics.gocloudmaps.com
 0.0.0.0 secure.gdcstatic.com
 0.0.0.0 secure.globalultracdn.com
 0.0.0.0 static.rapidglobalorbit.com
 0.0.0.0 synd.edgecdnc.com
-0.0.0.0 syndication.gcdnanalytics.com
 0.0.0.0 mygeomanager.org
 0.0.0.0 vnote-*.myqcloud.com
 0.0.0.0 mymokki.ru
@@ -2499,7 +2414,6 @@
 0.0.0.0 payer-ma-acture-*.mystrikingly.com
 0.0.0.0 orange-connexion*.godaddysites.com
 0.0.0.0 amazon-*.shop
-0.0.0.0 amazon8898.com
 0.0.0.0 ecommrce-web-amazon.netlify.app
 0.0.0.0 etisalat-amazonprime.com
 0.0.0.0 adswip.com
@@ -2591,10 +2505,8 @@
 0.0.0.0 ltlweight.trgr.me
 0.0.0.0 dhlproductosyservicios.com
 0.0.0.0 dhl-rpa-portal.infanion.com
-0.0.0.0 dhl-express-ppd.infanion.com
 0.0.0.0 mtm.rnz.mybluehost.me
 0.0.0.0 myjobdhl.earcu.com
-0.0.0.0 play.funfourmob.com
 0.0.0.0 wa-groupbebe.pages.dev
 0.0.0.0 fr-instagram.com
 0.0.0.0 instagram.irancell-10g-free.rf.gd
@@ -2664,7 +2576,6 @@
 0.0.0.0 e-outlook-online.com
 0.0.0.0 serverdata.ch
 0.0.0.0 nilousplaypen.com
-0.0.0.0 alarisequity.cyou
 0.0.0.0 wwwservicemsnlive-*.hubspotpagebuilder.com
 0.0.0.0 hergunavantaj.com.tr
 0.0.0.0 irrigationservices.co
@@ -2710,7 +2621,6 @@
 0.0.0.0 mst.ail.mybluehost.me
 0.0.0.0 swisspost.web.app
 0.0.0.0 base-dawgz.web.app
-0.0.0.0 gz-gmy.com
 0.0.0.0 tpro-airdrop.pages.dev
 0.0.0.0 tomarket-rewards.vercel.app
 0.0.0.0 tronlink-walletextension.webflow.io
@@ -2763,14 +2673,10 @@
 0.0.0.0 coinbaseexnsion.webflow.io
 0.0.0.0 llq.rsq.mybluehost.me
 0.0.0.0 mail.*-coinbase.com
-0.0.0.0 gawavalen.fun
-0.0.0.0 lameo.buzz
-0.0.0.0 bitenve.cc
 0.0.0.0 pancakeswap-*.vercel.app
 0.0.0.0 pancake-swap*.vercel.app
 0.0.0.0 pancake-nft*.vercel.app
 0.0.0.0 pancakeclaim-*.vercel.app
-0.0.0.0 pancakeswap.finance.expolorer.im
 0.0.0.0 pancake.run
 0.0.0.0 pay8-2v-*-gmailcom.vercel.app
 0.0.0.0 sso-nndax-io-auth.webflow.io
@@ -2868,7 +2774,6 @@
 0.0.0.0 kms-tool.com
 0.0.0.0 kmsauto.tech
 0.0.0.0 kmsauto.org
-0.0.0.0 furykms.com
 0.0.0.0 ativadorkmspico.com
 0.0.0.0 getkmspico.com
 0.0.0.0 kmspico10.com
@@ -2915,13 +2820,11 @@
 0.0.0.0 sparrowwallet.net
 0.0.0.0 tracker.club-os.com
 0.0.0.0 livestreaming24.xyz
-0.0.0.0 forimg.net
 0.0.0.0 marketiqhub.com
 0.0.0.0 cpeciadogfoods.com
 0.0.0.0 clearnetfab.net
 0.0.0.0 iconstaff.top
 0.0.0.0 rungamepc.ru
-0.0.0.0 game02-com.ru
 0.0.0.0 gameportpc.ru
 0.0.0.0 ajmaboxanherulv*.b-cdn.net
 0.0.0.0 anti-automation-v*.b-cdn.net
@@ -2939,7 +2842,6 @@
 0.0.0.0 rustdesk.io
 0.0.0.0 rustdesk.pl
 0.0.0.0 rustdesk.secure-box.de
-0.0.0.0 coinomiwallet.cc
 0.0.0.0 freesoftwarecreative.com
 0.0.0.0 macgsapptrck.com
 0.0.0.0 debridleech.com
@@ -2966,7 +2868,6 @@
 0.0.0.0 bteux.com
 0.0.0.0 childrenoftheclouds.com
 0.0.0.0 dating-express.com
-0.0.0.0 emailservicesnetau.com
 0.0.0.0 glaters.com
 0.0.0.0 mybach.xyz
 0.0.0.0 threeneptuneboot.com
@@ -2984,7 +2885,6 @@
 0.0.0.0 partners-tds.com
 0.0.0.0 sentinelbotcore.co.in
 0.0.0.0 kexornero.co.in
-0.0.0.0 vironexta.com
 0.0.0.0 fusionchainedge.com
 0.0.0.0 jartibbinght.com
 0.0.0.0 maxsecurityultimate.com
@@ -3049,7 +2949,6 @@
 0.0.0.0 dazactivator.com
 0.0.0.0 get-kmspico.com
 0.0.0.0 getkmspico.medium.com
-0.0.0.0 km-spico.ru
 0.0.0.0 kms-pc.com
 0.0.0.0 kmspico-mafia.com
 0.0.0.0 kmspico-official.medium.com
@@ -3065,7 +2964,6 @@
 0.0.0.0 massgrav.zapto.org
 0.0.0.0 massgrave.hopto.org
 0.0.0.0 official-kmspico.com
-0.0.0.0 official-kmspico.org
 0.0.0.0 sasktel.mmspos.com
 0.0.0.0 cractivator.com
 0.0.0.0 analytiwave.com
@@ -3077,17 +2975,11 @@
 0.0.0.0 phila.revenue*.cc
 0.0.0.0 bitchats.app
 0.0.0.0 bitchat.pro
-0.0.0.0 bitchat.live
 0.0.0.0 upa1bit.
 0.0.0.0 upbitbr.
-0.0.0.0 seloriva.com
-0.0.0.0 seloriva.net
 0.0.0.0 client.*-blockfi.com
-0.0.0.0 v2-app-lido-finance.cc
 0.0.0.0 network-jpn.com
 0.0.0.0 2e-bureau.com
-0.0.0.0 exoduswallet.at
-0.0.0.0 simpleswap.ac
 0.0.0.0 simpleswap.to
 0.0.0.0 villasmbuva.co.mz
 0.0.0.0 stylexlab.ru
@@ -3099,26 +2991,20 @@
 0.0.0.0 xsuki*.pages.dev
 0.0.0.0 bxchx.pages.dev
 0.0.0.0 xblockchecker*.pages.dev
-0.0.0.0 lastpassrecovery.com
 0.0.0.0 kgms.top
 0.0.0.0 arrakis2.com
-0.0.0.0 gomabalerainc.top
 0.0.0.0 gamefiledo6.pages.dev
 0.0.0.0 sportifymore.
 0.0.0.0 voting-express-tl.
 0.0.0.0 spotifyprimeszones-
 0.0.0.0 spotify*.ct.ws
-0.0.0.0 ligabenelux.com
 0.0.0.0 uniqlo-nz.com
 0.0.0.0 git44share.quest
 0.0.0.0 survey.dawn.com
-0.0.0.0 expleboted.com
 0.0.0.0 dsu-adguard.pro
 0.0.0.0 ennatcaraposin.com
 0.0.0.0 antitrojanwalls.live
 0.0.0.0 myshielstore.xyz
-0.0.0.0 credzium.co.in
-0.0.0.0 popcornpump.xyz
 0.0.0.0 smartdefend.net
 0.0.0.0 anget-direct.info
 0.0.0.0 aftop10.com
@@ -3130,12 +3016,9 @@
 0.0.0.0 xgram.asia
 0.0.0.0 simpleswap.casa
 0.0.0.0 easybit.site
-0.0.0.0 easybits.cc
-0.0.0.0 changely.at
 0.0.0.0 ff-exchange.space
 0.0.0.0 simplesvvvap.cyou
 0.0.0.0 nowchange.cyou
-0.0.0.0 fixedfloat.ac
 0.0.0.0 fixedfloat.ca
 0.0.0.0 v2-dexscreener.cc
 0.0.0.0 changenow-io.us
@@ -3179,7 +3062,6 @@
 0.0.0.0 yupooshoes.org
 0.0.0.0 yupooclothing.com
 0.0.0.0 trezordevices.io
-0.0.0.0 grabtrust.icu
 0.0.0.0 nodegoai.com
 0.0.0.0 trustwallet-app.io
 0.0.0.0 rabby.fi-v2.to
@@ -3195,7 +3077,6 @@
 0.0.0.0 app-slash.co.com
 0.0.0.0 slash-ap.co.com
 0.0.0.0 www-slash.co.com
-0.0.0.0 www-mechanicsbank.co.com
 0.0.0.0 spendesk.co.com
 0.0.0.0 www-mechonics.top
 0.0.0.0 coinomi.co.com
@@ -3205,7 +3086,6 @@
 0.0.0.0 trezosuiteapp.vercel.app
 0.0.0.0 tfjg-rjgu-egji-zjgi-orjg-rngj.netlify.app
 0.0.0.0 ldgerlive.us
-0.0.0.0 trezorsuite.at
 0.0.0.0 get-treezr-suit-en.framer.media
 0.0.0.0 app-ledger-desktop.wasmer.app
 0.0.0.0 ledgerapp.created.app
@@ -3213,7 +3093,6 @@
 0.0.0.0 ledger-wallet.gitlab.io
 0.0.0.0 sute-trezr.created.app
 0.0.0.0 tronssan.github.io
-0.0.0.0 aomicwallet.github.io
 0.0.0.0 tfjg-rjgu-eeti-zjti-ordg-rfgj.netlify.app
 0.0.0.0 c066b573.smrta.pages.dev
 0.0.0.0 webapp.ghost.io
@@ -3233,12 +3112,6 @@
 0.0.0.0 ateradata.com
 0.0.0.0 logtoatera.com
 0.0.0.0 signalatera.com
-0.0.0.0 aterasigin.com
-0.0.0.0 aterapanel.com
-0.0.0.0 ateratera.com
-0.0.0.0 lognatera.com
-0.0.0.0 ateraslog.com
-0.0.0.0 welatera.com
 0.0.0.0 paytrace-app.co.com
 0.0.0.0 scotanomect.cc
 0.0.0.0 scotlacomp.cc
@@ -3253,7 +3126,6 @@
 0.0.0.0 jup-dex.org
 0.0.0.0 shop-bitboxswiss.de
 0.0.0.0 bifboxswiss.de
-0.0.0.0 gitcompiler.com
 0.0.0.0 asliceza.org
 0.0.0.0 roundyearfun.org
 0.0.0.0 roundyearfun.com
@@ -3271,14 +3143,10 @@
 0.0.0.0 7zip.com
 0.0.0.0 7zip.cloud
 0.0.0.0 7-zip.com
-0.0.0.0 subscriptionprocess.im
 0.0.0.0 rblx-copier.vercel.app
-0.0.0.0 pc-huorong.com
 0.0.0.0 vexwin.gl
 0.0.0.0 payout-chatgpt.com
 0.0.0.0 tesseract-ocr.com
-0.0.0.0 opsecdefcloud.com
-0.0.0.0 checkpointviewzen.com
 0.0.0.0 cleanmymacos.org
 0.0.0.0 romsns.com
 0.0.0.0 aiclaude.jp
@@ -3291,13 +3159,11 @@
 0.0.0.0 hybridglobalnet.com
 0.0.0.0 vtg.lol
 0.0.0.0 tranyasy.com.cn
-0.0.0.0 zeof-defender.pro
 0.0.0.0 laptopprivacyado.com
 0.0.0.0 dyiket.com
 0.0.0.0 plus.rustfacepunch.com
 0.0.0.0 studio-blender.com
 0.0.0.0 qishmusic.com.cn
-0.0.0.0 sogoushurf.com
 0.0.0.0 todeskk.com
 0.0.0.0 www-qishiu.com.cn
 0.0.0.0 qishui-zn.hl.cn
@@ -3343,7 +3209,6 @@
 0.0.0.0 office-wps-hl.hl.cn
 0.0.0.0 todeskappa.com.cn
 0.0.0.0 qishui.team
-0.0.0.0 wps-cnzh.com
 0.0.0.0 dlworker.top
 0.0.0.0 360edge.cn
 0.0.0.0 app-google-zh.hl.cn
@@ -3394,7 +3259,6 @@
 0.0.0.0 360guard-360.cn
 0.0.0.0 360weishi-360.cn
 0.0.0.0 goldbergcoins.com
-0.0.0.0 erahitopupikloss.com
 0.0.0.0 labor-day-*.top
 0.0.0.0 16gift.com
 0.0.0.0 armour-inc-down.net
@@ -3506,7 +3370,6 @@
 0.0.0.0 losslesscut.cn
 0.0.0.0 kai-search.com
 0.0.0.0 luhxepremiumbags.com
-0.0.0.0 luhxetravelbag.co
 0.0.0.0 camelote.cn
 0.0.0.0 securesweep.pro
 0.0.0.0 safebooru.com
@@ -3531,20 +3394,15 @@
 0.0.0.0 timbuk2.com.de
 0.0.0.0 sanal-nine.vercel.app
 0.0.0.0 changelly.com.
-0.0.0.0 changelly.com.lc
 0.0.0.0 changelly.com.mx
 0.0.0.0 us-changelly.com.co
 0.0.0.0 app-changelly.net
 0.0.0.0 app.phantomlocal.com
 0.0.0.0 trezor-uk.at
-0.0.0.0 changelly-en.at
 0.0.0.0 en-leger.org
 0.0.0.0 ledger-nano.com
 0.0.0.0 ledger.net.cn
-0.0.0.0 onpointfcu.com
-0.0.0.0 onpointcu.portalaccess.app
 0.0.0.0 despegar.vercel.app
-0.0.0.0 gusdocment.top
 0.0.0.0 wlygrowth.com
 0.0.0.0 ludashisafe.com
 0.0.0.0 gtagrok.com
@@ -3553,3 +3411,4 @@
 0.0.0.0 pcsofts.site
 0.0.0.0 gover.top
 0.0.0.0 sumatrapdf.org
+0.0.0.0 fostergrantstore.com

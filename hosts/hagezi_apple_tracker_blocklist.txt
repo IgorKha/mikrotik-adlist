@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_67.txt
-! Version: 1.0.0.23
-! Last modified: 2026-12-06T15:32:07.252Z
+! Version: 1.0.0.24
+! Last modified: 2026-12-13T21:16:50.207Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 cstat.g.aaplimg.com
 0.0.0.0 diagassets.g.aaplimg.com
@@ -99,5 +99,4 @@
 0.0.0.0 marketing.services.apple
 0.0.0.0 beacon.shazam.com
 0.0.0.0 h4g3z1-native-apple.web.app
-0.0.0.0 applemediaservices.com
 0.0.0.0 qwapi.com

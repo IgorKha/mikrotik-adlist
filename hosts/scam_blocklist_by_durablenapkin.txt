@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_10.txt
-! Version: 1.0.22.80
-! Last modified: 2026-12-06T15:32:11.963Z
+! Version: 1.0.22.87
+! Last modified: 2026-12-13T21:16:56.663Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 1stfinancefirm.wixsite.com
 0.0.0.0 1stireland.com
@@ -30,7 +30,6 @@
 0.0.0.0 airteltower.com
 0.0.0.0 airtoff.com
 0.0.0.0 airup-romania.com
-0.0.0.0 airupsrbija.com
 0.0.0.0 aizipai.cn
 0.0.0.0 aldi-life.vip
 0.0.0.0 alindflepkaty14.pages.dev
@@ -70,6 +69,7 @@
 0.0.0.0 bcb.game
 0.0.0.0 bccnerty.com
 0.0.0.0 beautysolution24.com
+0.0.0.0 beautyt.shop
 0.0.0.0 beeaar.com
 0.0.0.0 beecrave.com
 0.0.0.0 benecharm.com
@@ -127,6 +127,7 @@
 0.0.0.0 casha.xyz
 0.0.0.0 casualdating1.com
 0.0.0.0 cda-zalukaj.prv.pl
+0.0.0.0 cdn-defac13.techresource.shop
 0.0.0.0 charmbean.com
 0.0.0.0 chat-o-live.com
 0.0.0.0 cheat-on.com
@@ -161,6 +162,7 @@
 0.0.0.0 crackedpc.org
 0.0.0.0 cracksway.com
 0.0.0.0 cryptot.net
+0.0.0.0 cual3up029pc73fi5jug.ucapsidop.info
 0.0.0.0 customizerbox.com
 0.0.0.0 cutty.app
 0.0.0.0 cycle100percent.com
@@ -188,7 +190,6 @@
 0.0.0.0 doh-gov.ph
 0.0.0.0 dolomiteoutlet.com
 0.0.0.0 dolystore.com
-0.0.0.0 dopestore.pl
 0.0.0.0 drakternorge.com
 0.0.0.0 draxu.com
 0.0.0.0 dreamgreenshoe.com
@@ -286,6 +287,7 @@
 0.0.0.0 friday99.com
 0.0.0.0 frostgoddess.com
 0.0.0.0 fuehrungszeugnis-service.de
+0.0.0.0 fullview.pl
 0.0.0.0 fumekart.com
 0.0.0.0 fundanemt.org
 0.0.0.0 furnishmyhome.ca
@@ -350,7 +352,6 @@
 0.0.0.0 icelandclothing.myshopify.com
 0.0.0.0 igloaptopto.net
 0.0.0.0 ikiha.com
-0.0.0.0 ikoee.com
 0.0.0.0 imagemotorcycles.co.nz
 0.0.0.0 imlb2c.com
 0.0.0.0 improtants.space
@@ -369,9 +370,9 @@
 0.0.0.0 indianevisaonline.com
 0.0.0.0 indianimmigration.org
 0.0.0.0 indianonlinevisas.org
+0.0.0.0 indianvisa-online.org
 0.0.0.0 indianvisa.online
 0.0.0.0 indianvisagov.com
-0.0.0.0 indianvisaonline.org
 0.0.0.0 indianvisaonlinegov.com
 0.0.0.0 indiaonlinevisa.org
 0.0.0.0 indiavisa-online.org
@@ -399,7 +400,6 @@
 0.0.0.0 jorvanda.com
 0.0.0.0 jsdimmigration.com
 0.0.0.0 jsdimmigrations.com
-0.0.0.0 karan-pc.com
 0.0.0.0 karanpcofficial.blogspot.com
 0.0.0.0 keltysale.com
 0.0.0.0 kesug.com
@@ -409,7 +409,6 @@
 0.0.0.0 kinomaniak.cc
 0.0.0.0 kinonline.pl
 0.0.0.0 kisserine.com
-0.0.0.0 kitchendecor.shop
 0.0.0.0 klasykavod.pl
 0.0.0.0 kms-pc.com
 0.0.0.0 kms-tool.com
@@ -434,6 +433,7 @@
 0.0.0.0 letteringift.com
 0.0.0.0 levath.com
 0.0.0.0 levelbash.com
+0.0.0.0 levelupstore.xyz
 0.0.0.0 lifestyletrading.co.za
 0.0.0.0 ligerking.com
 0.0.0.0 likenu.se
@@ -479,6 +479,7 @@
 0.0.0.0 mujib-store28.blogspot.com
 0.0.0.0 multifilmy.pl
 0.0.0.0 muskai.net
+0.0.0.0 muskbot.io
 0.0.0.0 muskusa.com
 0.0.0.0 mybestautologin567.com
 0.0.0.0 myblogshop.top
@@ -494,7 +495,6 @@
 0.0.0.0 navi100.com
 0.0.0.0 navi11.com
 0.0.0.0 navi12.com
-0.0.0.0 navi18.com
 0.0.0.0 navi2.com
 0.0.0.0 navi20.com
 0.0.0.0 navi20.ru
@@ -540,7 +540,6 @@
 0.0.0.0 navi90.com
 0.0.0.0 navi98.com
 0.0.0.0 navi99.com
-0.0.0.0 nayatowerinstallation.in.net
 0.0.0.0 nbdiscount.com
 0.0.0.0 neozor.com
 0.0.0.0 nevaon.com
@@ -586,6 +585,7 @@
 0.0.0.0 official.olymptrade-my.com
 0.0.0.0 officialkmspico.com
 0.0.0.0 oflike.com
+0.0.0.0 ojlkimed.vip
 0.0.0.0 okdebrid.com
 0.0.0.0 oldcube.com
 0.0.0.0 olive121407.studio.site
@@ -609,6 +609,7 @@
 0.0.0.0 pandzee.com
 0.0.0.0 paradisevs.com
 0.0.0.0 path2zillion.com
+0.0.0.0 pay.www.booking.id19845672.info
 0.0.0.0 peekpok.com
 0.0.0.0 penguinnow.com
 0.0.0.0 peppatees.com
@@ -630,6 +631,7 @@
 0.0.0.0 popeurope.com
 0.0.0.0 porkbunrr.web.app
 0.0.0.0 post-nachsenden.de
+0.0.0.0 powerboostup.com
 0.0.0.0 prawdziwefilmy.pl
 0.0.0.0 premiumqualityblanket.com
 0.0.0.0 primeleech.com
@@ -640,6 +642,7 @@
 0.0.0.0 punyauang.xyz
 0.0.0.0 q3i5q2r6.stackpathcdn.com
 0.0.0.0 qq51f.short.gy
+0.0.0.0 qttlpn.shop
 0.0.0.0 quitasueno.com
 0.0.0.0 quotex.com.in
 0.0.0.0 re-captha-version-3-277.buzz
@@ -712,7 +715,6 @@
 0.0.0.0 sportswearfanatics.com
 0.0.0.0 sportswearforfans.com
 0.0.0.0 spotgee.com
-0.0.0.0 spreadstores.com
 0.0.0.0 stableuniswap.xyz
 0.0.0.0 staging.zendrop.com
 0.0.0.0 stallioncredit.com
@@ -784,7 +786,6 @@
 0.0.0.0 trivo.uk
 0.0.0.0 trkucibqy.com
 0.0.0.0 tronilnk.com
-0.0.0.0 trump-drop.org
 0.0.0.0 trumpsupport.help
 0.0.0.0 turtleclient.xyz
 0.0.0.0 twinsbio.com
@@ -813,14 +814,12 @@
 0.0.0.0 uniswaplender.xyz
 0.0.0.0 uniswaplending.xyz
 0.0.0.0 uniswapnft.xyz
-0.0.0.0 uniswaps-v3.org
 0.0.0.0 uniswapstake.xyz
 0.0.0.0 uniswapstaking.xyz
 0.0.0.0 uniswaptoken.xyz
 0.0.0.0 uniswaptrading.xyz
 0.0.0.0 universityofqatarrectorate.godaddysites.com
 0.0.0.0 updatesnow.click
-0.0.0.0 upfilm.pl
 0.0.0.0 uplevelreward.com
 0.0.0.0 uprising.kip.pro
 0.0.0.0 ureashi.com
@@ -868,6 +867,7 @@
 0.0.0.0 weathly.com
 0.0.0.0 webvod.pl
 0.0.0.0 whbinder.com
+0.0.0.0 wichky.info
 0.0.0.0 wikeb.com
 0.0.0.0 wintexfashions.com
 0.0.0.0 wisdomganga.com
@@ -916,7 +916,6 @@
 0.0.0.0 zedbubble.com
 0.0.0.0 zerknij-tv.pl
 0.0.0.0 zerorolex.com
-0.0.0.0 zerowasteinitiative.com
 0.0.0.0 zhongda.info
 0.0.0.0 zlibrary.to
 0.0.0.0 zobaczfilm.com

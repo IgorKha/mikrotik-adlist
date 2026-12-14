@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_63.txt
-! Version: 1.0.1.42
-! Last modified: 2026-12-06T15:32:06.947Z
+! Version: 1.0.1.43
+! Last modified: 2026-12-13T21:16:49.710Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 c-bingapis-com.dual-a-0034.a-msedge.net
 0.0.0.0 measure.office.com.akamaized.net
@@ -41,12 +41,7 @@
 0.0.0.0 c.bingapis.com
 0.0.0.0 measure.office.net.edgesuite.net
 0.0.0.0 75bc19db85aa9954cde5a58575d3a319.fp.measure.office.com.homeonair.net
-0.0.0.0 ecs.nel.measure.office.net.homeonair.net
-0.0.0.0 excelonline.nel.measure.office.net.homeonair.net
-0.0.0.0 m365cdn.nel.measure.office.net.homeonair.net
-0.0.0.0 onenoteonline.nel.measure.office.net.homeonair.net
-0.0.0.0 spo.nel.measure.office.net.homeonair.net
-0.0.0.0 teams.nel.measure.office.net.homeonair.net
+0.0.0.0 measure.office.net.homeonair.net
 0.0.0.0 auc-visio-telemetry.officeapps.live.com
 0.0.0.0 brc-visio-telemetry.officeapps.live.com
 0.0.0.0 cac-visio-telemetry.officeapps.live.com
@@ -312,8 +307,7 @@
 0.0.0.0 diagnostics-eudb.office.com
 0.0.0.0 measure.office.com
 0.0.0.0 measure.office.net
-0.0.0.0 identity.nel.measure.office.net.intern.schreinereistumpf.de
-0.0.0.0 prod.editor.ads.trafficmanager.net
+0.0.0.0 measure.office.net.intern.schreinereistumpf.de
 0.0.0.0 tracker.flightview.com.trafficmanager.net
 0.0.0.0 events.data.trafficmanager.net
 0.0.0.0 vortex.data.trafficmanager.net
@@ -328,6 +322,7 @@
 0.0.0.0 ppc-powerpoint-telemetry.wac.trafficmanager.net
 0.0.0.0 ppc-word-telemetry.wac.trafficmanager.net
 0.0.0.0 word-telemetry.wac.trafficmanager.net
+0.0.0.0 ads.trafficmanager.net
 0.0.0.0 adsdk.trafficmanager.net
 0.0.0.0 agps-location-livenet.trafficmanager.net
 0.0.0.0 analytics.trafficmanager.net
@@ -351,7 +346,6 @@
 0.0.0.0 o365diagtelemetry.trafficmanager.net
 0.0.0.0 office-events-data.trafficmanager.net
 0.0.0.0 oms-analytics.trafficmanager.net
-0.0.0.0 partnerfraudevents.trafficmanager.net
 0.0.0.0 pixel-sync.trafficmanager.net
 0.0.0.0 self-events-data.trafficmanager.net
 0.0.0.0 ssp-prod-eastus-nonmutt.trafficmanager.net

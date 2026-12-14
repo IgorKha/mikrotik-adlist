@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_65.txt
-! Version: 1.0.0.55
-! Last modified: 2026-12-06T15:32:07.469Z
+! Version: 1.0.0.56
+! Last modified: 2026-12-13T21:16:49.880Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 vhs.wwstat.com.eo.unicomcdn.com.cn
 0.0.0.0 az.appstore.vivo.com.cn
@@ -14,7 +14,6 @@
 0.0.0.0 trace-h5sdk.vivo.com.cn
 0.0.0.0 tracking-adnet.vivo.com.cn
 0.0.0.0 ads-marketing-vivofs.vivo.com.cn.ctdns.cn
-0.0.0.0 vhs.wwstat.com.ctdns.cn
 0.0.0.0 trackercollect.ddxq.mobi
 0.0.0.0 trackerfeed.ddxq.mobi
 0.0.0.0 vhs.wwstat.com.eo.dnse0.com
@@ -194,7 +193,6 @@
 0.0.0.0 kz-vcode-api.vivoglobal.com
 0.0.0.0 kz-vcode-od.vivoglobal.com
 0.0.0.0 kz-vcode-or.vivoglobal.com
-0.0.0.0 monitor-stsdk.vivoglobal.com
 0.0.0.0 mx-album-api.vivoglobal.com
 0.0.0.0 mx-api-stsdk.vivoglobal.com
 0.0.0.0 mx-cota.vivoglobal.com
@@ -212,8 +210,6 @@
 0.0.0.0 mx-vcode-api.vivoglobal.com
 0.0.0.0 mx-vcode-od.vivoglobal.com
 0.0.0.0 mx-vcode-or.vivoglobal.com
-0.0.0.0 onrt-stsdk.vivoglobal.com
-0.0.0.0 ort-stsdk.vivoglobal.com
 0.0.0.0 pe-api-stsdk.vivoglobal.com
 0.0.0.0 pe-err-up.vivoglobal.com
 0.0.0.0 pe-monitor-stsdk.vivoglobal.com
@@ -223,8 +219,6 @@
 0.0.0.0 pe-prt-stsdk.vivoglobal.com
 0.0.0.0 pe-st-sl.vivoglobal.com
 0.0.0.0 pe-stsdk.vivoglobal.com
-0.0.0.0 pnrt-stsdk.vivoglobal.com
-0.0.0.0 prt-stsdk.vivoglobal.com
 0.0.0.0 ro-up.vivoglobal.com
 0.0.0.0 ru-album-api.vivoglobal.com
 0.0.0.0 ru-analyzer-appstore.vivoglobal.com
