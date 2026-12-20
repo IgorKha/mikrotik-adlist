@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_57.txt
-! Version: 1.0.15.61
-! Last modified: 2026-12-13T21:16:49.236Z
+! Version: 1.0.15.62
+! Last modified: 2026-12-20T11:59:18.113Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 06i0c3.top
 0.0.0.0 1000-dating-sites.com
@@ -388,6 +388,7 @@
 0.0.0.0 datingwithherpes.org
 0.0.0.0 datingzero.com
 0.0.0.0 datingzest.com
+0.0.0.0 datingzone.shop
 0.0.0.0 deafdatingzone.com
 0.0.0.0 deailinks.com
 0.0.0.0 delawareflirt.com

@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt
-! Version: 1.0.21.97
-! Last modified: 2026-12-13T21:17:06.256Z
+! Version: 1.0.22.3
+! Last modified: 2026-12-20T11:59:33.177Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 one4u.0lx.net
 0.0.0.0 ipfs.eth.aragon.network
@@ -152,7 +152,6 @@
 0.0.0.0 350.com
 0.0.0.0 351.at
 0.0.0.0 36f.de
-0.0.0.0 3blogger.com
 0.0.0.0 3ya.de
 0.0.0.0 4.je
 0.0.0.0 42t.com
@@ -174,7 +173,6 @@
 0.0.0.0 66ghz.com
 0.0.0.0 6te.net
 0.0.0.0 7.je
-0.0.0.0 741.com
 0.0.0.0 766.at
 0.0.0.0 7m.pl
 0.0.0.0 8.je
@@ -401,7 +399,6 @@
 0.0.0.0 chat.dj
 0.0.0.0 chat3.de
 0.0.0.0 city.tl
-0.0.0.0 cixx6.com
 0.0.0.0 ciy.de
 0.0.0.0 cl.gp
 0.0.0.0 cl4n.org
@@ -412,10 +409,10 @@
 0.0.0.0 clandomain.de
 0.0.0.0 clandomain.org
 0.0.0.0 cli.re
-0.0.0.0 clipser.com
 0.0.0.0 cloud-ip.biz
 0.0.0.0 cloud-ip.cc
 0.0.0.0 cloudflare-ipfs.com
+0.0.0.0 cloudnaery.net
 0.0.0.0 cloudns.asia
 0.0.0.0 cloudns.be
 0.0.0.0 cloudns.biz
@@ -602,7 +599,6 @@
 0.0.0.0 formbuddy.com
 0.0.0.0 forum.lc
 0.0.0.0 forum7.de
-0.0.0.0 forumil.com
 0.0.0.0 fotos.lc
 0.0.0.0 fr.am
 0.0.0.0 fr.gp
@@ -633,7 +629,6 @@
 0.0.0.0 freeweb.me
 0.0.0.0 freewebhosting4u.com
 0.0.0.0 freewebhostingarea.com
-0.0.0.0 freewebhostmost.com
 0.0.0.0 freewebpages.org
 0.0.0.0 freewebportal.com
 0.0.0.0 freewebs.com
@@ -676,7 +671,6 @@
 0.0.0.0 gr.kg
 0.0.0.0 gr-site.com
 0.0.0.0 grabify.org
-0.0.0.0 graffiti.net
 0.0.0.0 gratis.lc
 0.0.0.0 great-site.net
 0.0.0.0 greatnow.com
@@ -764,6 +758,7 @@
 0.0.0.0 int.ps
 0.0.0.0 internetsite.eu
 0.0.0.0 intoupload.net
+0.0.0.0 inube.com
 0.0.0.0 invoicenotices.com
 0.0.0.0 inx.lv
 0.0.0.0 ipfs.ink
@@ -874,7 +869,6 @@
 0.0.0.0 maddsites.com
 0.0.0.0 mail.ht
 0.0.0.0 majesticbank.at
-0.0.0.0 majesticbank.de
 0.0.0.0 maminforum.com
 0.0.0.0 mashstaffing.com
 0.0.0.0 mdbgo.io
@@ -1159,9 +1153,9 @@
 0.0.0.0 surl.lt
 0.0.0.0 sv.gp
 0.0.0.0 sviluppo.host
+0.0.0.0 sweb.cz
 0.0.0.0 swtest.ru
 0.0.0.0 sxx.in
-0.0.0.0 sylu.cc
 0.0.0.0 sylu.net
 0.0.0.0 synergize.co
 0.0.0.0 t.gp
@@ -1183,7 +1177,6 @@
 0.0.0.0 testingnow.me
 0.0.0.0 th.gp
 0.0.0.0 thd.cc
-0.0.0.0 the-finance-world.com
 0.0.0.0 thoughtlanes.net
 0.0.0.0 tiiny.host
 0.0.0.0 tiiny.io
@@ -1363,7 +1356,6 @@
 0.0.0.0 y.gp
 0.0.0.0 y0.pl
 0.0.0.0 y55.eu
-0.0.0.0 ygrrvlvvgf.top
 0.0.0.0 yip.su
 0.0.0.0 yj.ae
 0.0.0.0 ykm.de

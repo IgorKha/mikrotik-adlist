@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_14.txt
-! Version: 1.0.15.31
-! Last modified: 2026-12-13T21:16:51.164Z
+! Version: 1.0.15.35
+! Last modified: 2026-12-20T11:59:19.767Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 0daib.pl
 0.0.0.0 0x01n2ptpuz3.com
@@ -382,3 +382,16 @@
 0.0.0.0 bemarket.shop
 0.0.0.0 ecipo.life
 0.0.0.0 hervisale.shop
+0.0.0.0 fb.stg.html-load.com
+0.0.0.0 es.html-load.com
+0.0.0.0 fun.suburbantipi.com
+0.0.0.0 luck.spikeearrings.com
+0.0.0.0 smog.seminarhost.com
+0.0.0.0 c.ltmsphrcl.net
+0.0.0.0 viwbpyx6.ad1n.net
+0.0.0.0 analytics.id5-tech.io
+0.0.0.0 dsp.upscale.digital
+0.0.0.0 c.spolecznosci.net
+0.0.0.0 pixitrixi-74785d71fbe1.herokuapp.com
+0.0.0.0 cm.idealmedia.io
+0.0.0.0 ssp.wp.pl

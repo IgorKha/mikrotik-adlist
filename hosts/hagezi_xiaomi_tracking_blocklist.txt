@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_60.txt
-! Version: 1.0.15.14
-! Last modified: 2026-12-13T21:16:49.397Z
+! Version: 1.0.15.15
+! Last modified: 2026-12-20T11:59:18.248Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 traffic-media.co.uk
 0.0.0.0 mistat.india.xiaomi.com.edgesuite.net
@@ -86,6 +86,7 @@
 0.0.0.0 ad.mi.com
 0.0.0.0 ads.mi.com
 0.0.0.0 e.mi.com
+0.0.0.0 nr.mi.com
 0.0.0.0 pandora.mi.com
 0.0.0.0 resolver.gslb.mi-idc.com
 0.0.0.0 api.bbs.miui.com

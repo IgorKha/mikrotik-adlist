@@ -1,7 +1,9 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt
-! Version: 1.0.18.99
-! Last modified: 2026-12-13T21:16:38.456Z
+! Version: 1.0.19.1
+! Last modified: 2026-12-20T11:59:07.272Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
+0.0.0.0 heroagigo.com
+0.0.0.0 plump-plastic.com
 0.0.0.0 adfractal.com
 0.0.0.0 runative-syndicate.com
 0.0.0.0 insightjs.org
@@ -245,7 +247,6 @@
 0.0.0.0 affroller.com
 0.0.0.0 aftrk3.com
 0.0.0.0 agat-tech.com
-0.0.0.0 aimging.com
 0.0.0.0 ak-is2.net
 0.0.0.0 albonsa.com
 0.0.0.0 alexatracker.com
@@ -343,12 +344,10 @@
 0.0.0.0 directdexchange.com
 0.0.0.0 displayvertising.com
 0.0.0.0 domainparkingmanager.it
-0.0.0.0 dpuppers.com
 0.0.0.0 dreamteamaffiliates.com
 0.0.0.0 drsmediaexchange.com
 0.0.0.0 dsb68d.com
 0.0.0.0 dsp5stero.com
-0.0.0.0 earlinessone.xyz
 0.0.0.0 easyconverts.com
 0.0.0.0 eeco.xyz
 0.0.0.0 efficientorbit.co

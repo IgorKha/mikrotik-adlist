@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_3.txt
-! Version: 1.0.18.52
-! Last modified: 2026-12-13T21:16:32.539Z
+! Version: 1.0.18.61
+! Last modified: 2026-12-20T11:59:01.439Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 1-1ads.com
 0.0.0.0 101com.com
@@ -594,6 +594,7 @@
 0.0.0.0 ads1.virtual-nights.com
 0.0.0.0 ads10.speedbit.com
 0.0.0.0 ads180.com
+0.0.0.0 ads2-adnow.com
 0.0.0.0 ads2.contentabc.com
 0.0.0.0 ads2.femmefab.nl
 0.0.0.0 ads2.gamecity.net
@@ -687,6 +688,7 @@
 0.0.0.0 adservice.google.com
 0.0.0.0 adservice.google.com.mt
 0.0.0.0 adserving.unibet.com
+0.0.0.0 adservingfactory.com
 0.0.0.0 adservingfront.com
 0.0.0.0 adservrs.com
 0.0.0.0 adservrs.com.edgekey.net
@@ -849,7 +851,6 @@
 0.0.0.0 amazingcounters.com
 0.0.0.0 amazon-adsystem.com
 0.0.0.0 americash.com
-0.0.0.0 ampscamp.net
 0.0.0.0 amung.us
 0.0.0.0 analytics-fe.digital-cloud-prem.medallia.eu
 0.0.0.0 analytics-production.hapyak.com
@@ -884,7 +885,6 @@
 0.0.0.0 analytics.tiktok.com
 0.0.0.0 analytics.xelondigital.com
 0.0.0.0 analytics.yahoo.com
-0.0.0.0 analyticsapi.happypancake.net
 0.0.0.0 ancientact.com
 0.0.0.0 androiddownload.net
 0.0.0.0 aniview.com
@@ -1337,6 +1337,7 @@
 0.0.0.0 compactbanner.com
 0.0.0.0 comparereaction.com
 0.0.0.0 compilework.com
+0.0.0.0 comprabanner.it
 0.0.0.0 conditionchange.com
 0.0.0.0 conductrics.com
 0.0.0.0 confiant-integrations.net
@@ -1385,7 +1386,6 @@
 0.0.0.0 counter.snackly.co
 0.0.0.0 counting.kmindex.ru
 0.0.0.0 coupling-media.de
-0.0.0.0 cowbelltime.com
 0.0.0.0 coxmt.com
 0.0.0.0 cozyhillside.com
 0.0.0.0 cpalead.com
@@ -1496,7 +1496,6 @@
 0.0.0.0 dogcollarfavourbluff.com
 0.0.0.0 domaining.in
 0.0.0.0 domdex.com
-0.0.0.0 doqpm.click
 0.0.0.0 dotmetrics.net
 0.0.0.0 dotomi.com
 0.0.0.0 doubleclick.com
@@ -1594,6 +1593,7 @@
 0.0.0.0 evencoating.com
 0.0.0.0 eventexistence.com
 0.0.0.0 events-eu.freshsuccess.com
+0.0.0.0 events-temp.artlist.io
 0.0.0.0 events-us.freshsuccess.com
 0.0.0.0 events.hotjar.io
 0.0.0.0 everestads.net
@@ -1881,7 +1881,6 @@
 0.0.0.0 iadnet.com
 0.0.0.0 ibillboard.com
 0.0.0.0 icptrack.com
-0.0.0.0 icywinter.com
 0.0.0.0 id5-sync.com
 0.0.0.0 idealadvertising.net
 0.0.0.0 idevaffiliate.com
@@ -1900,7 +1899,6 @@
 0.0.0.0 images-pw.secureserver.net
 0.0.0.0 img.prohardver.hu
 0.0.0.0 imgpromo.easyrencontre.com
-0.0.0.0 immensehoney.com
 0.0.0.0 imonomy.com
 0.0.0.0 imp.i312864.net
 0.0.0.0 impchkdsp.com
@@ -1948,7 +1946,6 @@
 0.0.0.0 internetfuel.com
 0.0.0.0 interreklame.de
 0.0.0.0 ioam.de
-0.0.0.0 ip.ro
 0.0.0.0 iperceptions.com
 0.0.0.0 ipredictive.com
 0.0.0.0 ipstack.com
@@ -2348,6 +2345,7 @@
 0.0.0.0 newads.bangbros.com
 0.0.0.0 newnet.qsrch.com
 0.0.0.0 newnudecash.com
+0.0.0.0 news-bobeho.com
 0.0.0.0 news-cdn.site
 0.0.0.0 newsadsppush.com
 0.0.0.0 newsbotnet.com
@@ -2395,7 +2393,6 @@
 0.0.0.0 offerforge.com
 0.0.0.0 offermatica.com
 0.0.0.0 offers.gateway-lts450.com
-0.0.0.0 offers.ltsc-has.com
 0.0.0.0 offshoregeology.com
 0.0.0.0 ogads-pa.googleapis.com
 0.0.0.0 oglasi.posjetnica.com
@@ -2806,6 +2803,7 @@
 0.0.0.0 s.adroll.com
 0.0.0.0 s.appreports.net
 0.0.0.0 s.dmmew.com
+0.0.0.0 s.ocado.com
 0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s.uuidksinc.net
 0.0.0.0 s20dh7e9dh.com
@@ -2855,7 +2853,6 @@
 0.0.0.0 segment-cdn.producthunt.com
 0.0.0.0 selectivesummer.com
 0.0.0.0 semasio.net
-0.0.0.0 sendmepixel.com
 0.0.0.0 seraphichorizon.com
 0.0.0.0 serendipityecho.com
 0.0.0.0 serv0.com
@@ -2946,7 +2943,6 @@
 0.0.0.0 sombersea.com
 0.0.0.0 sombersquirrel.com
 0.0.0.0 sombersurprise.com
-0.0.0.0 somniture.stuff.co.nz
 0.0.0.0 somoaudience.com
 0.0.0.0 sonobi.com
 0.0.0.0 sourcepoint.vice.com
@@ -2992,6 +2988,7 @@
 0.0.0.0 srwww1.com
 0.0.0.0 sshowads.pubmatic.com
 0.0.0.0 sskzlabs.com
+0.0.0.0 sstrk.printemps.com
 0.0.0.0 st.dynamicyield.com
 0.0.0.0 st.pubmatic.com
 0.0.0.0 stack-sonar.com
@@ -3211,6 +3208,7 @@
 0.0.0.0 toplistcity.com
 0.0.0.0 topsir.com
 0.0.0.0 topsites.com.br
+0.0.0.0 topsolutions.ttrk.io
 0.0.0.0 topstats.com
 0.0.0.0 totemcash.com
 0.0.0.0 touchclarity.com
@@ -3250,6 +3248,7 @@
 0.0.0.0 trackedweb.net
 0.0.0.0 tracker.bannerflow.com
 0.0.0.0 tracker.cdnbye.com
+0.0.0.0 tracker.clawodoo.com
 0.0.0.0 tracker.colatv88xb.cc
 0.0.0.0 tracker.icerocket.com
 0.0.0.0 tracker.metricool.com
@@ -3314,8 +3313,11 @@
 0.0.0.0 triptease.io
 0.0.0.0 trk.4ff.pro
 0.0.0.0 trk.bc.shutterfly.com
+0.0.0.0 trk.cultura.com
+0.0.0.0 trk.gamebassadors.network
 0.0.0.0 trk.pinterest.com
 0.0.0.0 trk.techtarget.com
+0.0.0.0 trk.verify-session.com
 0.0.0.0 trk1.avdlink.net
 0.0.0.0 trk42.net
 0.0.0.0 trkm.mg.thegoodybag.co.uk
@@ -3339,6 +3341,7 @@
 0.0.0.0 tumbleicicle.com
 0.0.0.0 turboadv.com
 0.0.0.0 turn.com
+0.0.0.0 tvscipixel.com
 0.0.0.0 twelvedawn.com
 0.0.0.0 twisty.net
 0.0.0.0 twittad.com
@@ -3427,6 +3430,7 @@
 0.0.0.0 vpon.com
 0.0.0.0 vrs.cz
 0.0.0.0 vtracy.de
+0.0.0.0 vtrk.dv.tech
 0.0.0.0 vungle.com
 0.0.0.0 w55c.net
 0.0.0.0 wa.and.co.uk
