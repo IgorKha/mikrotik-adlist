@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_54.txt
-! Version: 1.0.17.59
-! Last modified: 2026-12-13T21:17:06.115Z
+! Version: 1.0.17.62
+! Last modified: 2026-12-20T11:59:33.308Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 dyn.addr.tools
 0.0.0.0 changeip.co.uk
@@ -61,7 +61,6 @@
 0.0.0.0 0x.no
 0.0.0.0 100mountain.com
 0.0.0.0 10dv.com
-0.0.0.0 10x.es
 0.0.0.0 120v.ac
 0.0.0.0 123ddns.com
 0.0.0.0 1337.cx
@@ -176,7 +175,6 @@
 0.0.0.0 at-band-camp.net
 0.0.0.0 ath.cx
 0.0.0.0 atholdinginc.com
-0.0.0.0 atlantatruckdrivingschool.us
 0.0.0.0 auraria.org
 0.0.0.0 authorizeddns.net
 0.0.0.0 authorizeddns.org
@@ -310,12 +308,12 @@
 0.0.0.0 compuinter.com
 0.0.0.0 computersforpeace.net
 0.0.0.0 compy.ca
+0.0.0.0 comsui.com
 0.0.0.0 comxa.com
 0.0.0.0 con-ip.com
 0.0.0.0 conditsis.com
 0.0.0.0 contepsa.com
 0.0.0.0 coolpage.biz
-0.0.0.0 coplien.org
 0.0.0.0 corbina.ru
 0.0.0.0 coreytech.com
 0.0.0.0 couchpotatofries.org
@@ -467,7 +465,6 @@
 0.0.0.0 dray-dns.de
 0.0.0.0 drayddns.com
 0.0.0.0 draydns.de
-0.0.0.0 dropfiles.net
 0.0.0.0 drunkensailor.org
 0.0.0.0 dsmtp.com
 0.0.0.0 dtdns.com
@@ -611,7 +608,6 @@
 0.0.0.0 epac.to
 0.0.0.0 epicgamer.org
 0.0.0.0 epicmilk.com
-0.0.0.0 eptechguys.com
 0.0.0.0 esmtp.biz
 0.0.0.0 essentialventure.com
 0.0.0.0 essexregional.org
@@ -665,7 +661,6 @@
 0.0.0.0 flashserv.net
 0.0.0.0 flat4free.com
 0.0.0.0 flazzard.com
-0.0.0.0 fleetmanagement.biz
 0.0.0.0 flexiblegeeks.com
 0.0.0.0 flick2.me
 0.0.0.0 flick2.net
@@ -823,7 +818,6 @@
 0.0.0.0 ham-radio-op.net
 0.0.0.0 hamshack.info
 0.0.0.0 happyforever.com
-0.0.0.0 hatenboer.org
 0.0.0.0 hbmc.net
 0.0.0.0 health-carereform.com
 0.0.0.0 her.name
@@ -889,7 +883,6 @@
 0.0.0.0 humboldtoils.com
 0.0.0.0 humorvisite.eu
 0.0.0.0 hunnur.com
-0.0.0.0 hyperhost.icu
 0.0.0.0 iamallama.com
 0.0.0.0 iamgr.com
 0.0.0.0 iask.in
@@ -1379,7 +1372,6 @@
 0.0.0.0 onthewifi.com
 0.0.0.0 ooguy.com
 0.0.0.0 opik.net
-0.0.0.0 opior.com
 0.0.0.0 oray.com
 0.0.0.0 oray.in
 0.0.0.0 oray.me
@@ -1435,6 +1427,7 @@
 0.0.0.0 pihpc.net
 0.0.0.0 pihq.net
 0.0.0.0 pii.at
+0.0.0.0 piii.net
 0.0.0.0 piroge.com
 0.0.0.0 pishell.com
 0.0.0.0 pishell.net
@@ -1496,7 +1489,6 @@
 0.0.0.0 recyclesolutionsllc.com
 0.0.0.0 redirectme.net
 0.0.0.0 redundantdns.com
-0.0.0.0 reijn.org
 0.0.0.0 remoteaccess.me
 0.0.0.0 remotecam.nu
 0.0.0.0 remotewire.net
@@ -1505,7 +1497,6 @@
 0.0.0.0 ro.lt
 0.0.0.0 robinhud.com
 0.0.0.0 robot-armies.com
-0.0.0.0 rockingwranchinc.com
 0.0.0.0 ron.si
 0.0.0.0 root.sx
 0.0.0.0 root64.de
@@ -1550,7 +1541,6 @@
 0.0.0.0 sendsmtp.com
 0.0.0.0 sequoiapartners.com
 0.0.0.0 serendipityshores.com
-0.0.0.0 serprise.com
 0.0.0.0 servebbs.com
 0.0.0.0 servebbs.net
 0.0.0.0 servebbs.org
@@ -1696,18 +1686,15 @@
 0.0.0.0 tempors.com
 0.0.0.0 texasdollies.com
 0.0.0.0 tftpd.net
-0.0.0.0 tgssys.com
 0.0.0.0 thatip.com
 0.0.0.0 thddns.net
 0.0.0.0 the-button.com
 0.0.0.0 thehomeserver.net
-0.0.0.0 themcmillans.org
 0.0.0.0 thenest.org
 0.0.0.0 thenme.net
 0.0.0.0 theoceanforest.com
 0.0.0.0 thesemmels.com
 0.0.0.0 theworkpc.com
-0.0.0.0 thingsnewandused.com
 0.0.0.0 thruhere.net
 0.0.0.0 ticp.net
 0.0.0.0 ticp.vip
@@ -1743,7 +1730,6 @@
 0.0.0.0 ucvradio.cl
 0.0.0.0 udp64.de
 0.0.0.0 ufcfan.org
-0.0.0.0 ufodns.com
 0.0.0.0 ugo.si
 0.0.0.0 uicp.cn
 0.0.0.0 uicp.fun
@@ -1758,7 +1744,6 @@
 0.0.0.0 uni.cx
 0.0.0.0 unibutton.com
 0.0.0.0 unitedhardwood.com
-0.0.0.0 universalonline.com
 0.0.0.0 unusualperson.com
 0.0.0.0 updatecache.net
 0.0.0.0 upperrealm.com
@@ -1877,7 +1862,6 @@
 0.0.0.0 ydns.io
 0.0.0.0 ygto.com
 0.0.0.0 yi.org
-0.0.0.0 yiannamarie.com
 0.0.0.0 yicp.fun
 0.0.0.0 yiff.fi
 0.0.0.0 yn.lt
