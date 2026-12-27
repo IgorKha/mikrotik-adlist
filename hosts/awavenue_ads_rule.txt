@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_53.txt
-! Version: 1.0.15.88
-! Last modified: 2026-12-20T11:59:07.136Z
+! Version: 1.0.15.89
+! Last modified: 2026-12-27T13:00:29.537Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 1500020991.vodplayer.wxamedia.com
 0.0.0.0 1500022744.vodplayer.wxamedia.com
@@ -35,6 +35,7 @@
 0.0.0.0 ad.jia.360.cn
 0.0.0.0 ad.life.360.cn
 0.0.0.0 ad.maoyan.com
+0.0.0.0 ad.nbxskeji.com
 0.0.0.0 ad.partner.gifshow.com
 0.0.0.0 ad.player.baidu.com
 0.0.0.0 ad.qingting.fm
@@ -287,10 +288,12 @@
 0.0.0.0 c.bidtoolads.com
 0.0.0.0 c.etoolads.cn
 0.0.0.0 c.evidon.com
+0.0.0.0 c.gdt.qq.com
 0.0.0.0 c.gj.qq.com
 0.0.0.0 c.kuaiduizuoye.com
 0.0.0.0 c.sayhi.360.cn
 0.0.0.0 c2.gdt.qq.com
+0.0.0.0 c3.gdt.qq.com
 0.0.0.0 canvas-cdn.gdt.qq.com
 0.0.0.0 catalog.fjwhcbsh.com
 0.0.0.0 cbjs.baidu.com
@@ -661,6 +664,7 @@
 0.0.0.0 recmd-cmp.hismarttv.com
 0.0.0.0 recommend-drcn.hms.dbankcloud.cn
 0.0.0.0 report.dxunion.cn
+0.0.0.0 report.shunchangzhixing.com
 0.0.0.0 report.tencentmusic.com
 0.0.0.0 report.tv.kohesport.qq.com
 0.0.0.0 res.hubcloud.com.cn
@@ -690,6 +694,7 @@
 0.0.0.0 saxysec.com
 0.0.0.0 scs.openspeech.cn
 0.0.0.0 sdk-ab-config.qquanquan.com
+0.0.0.0 sdk-adx.shanghailingye.cn
 0.0.0.0 sdk-cache.video.ptqy.gitv.tv
 0.0.0.0 sdk-track.66mobi.com
 0.0.0.0 sdk.1rtb.net
@@ -776,6 +781,7 @@
 0.0.0.0 tj.video.qq.com
 0.0.0.0 tk.anythinktech.com
 0.0.0.0 tk.statisticslinks.com
+0.0.0.0 tm.sigmob.cn
 0.0.0.0 tmead.y.qq.com
 0.0.0.0 tmeadcomm.y.qq.com
 0.0.0.0 tmfmazu-wangka.m.qq.com
@@ -810,6 +816,7 @@
 0.0.0.0 tracking-adnet.vivo.com.cn
 0.0.0.0 tracking.miui.com
 0.0.0.0 tracking.rus.miui.com
+0.0.0.0 tstatic.66mobi.com
 0.0.0.0 tuiguang.meitu.com
 0.0.0.0 tvapp.hpplay.cn
 0.0.0.0 tvuser-ch.cedock.com
@@ -825,6 +832,7 @@
 0.0.0.0 uedas.qidian.com
 0.0.0.0 uhabo.com
 0.0.0.0 ulog-sdk.gifshow.com
+0.0.0.0 ulog-sdk.ksapisrv.com
 0.0.0.0 ulogjs.gifshow.com
 0.0.0.0 ulogs.umeng.com
 0.0.0.0 ulogs.umengcloud.com
@@ -833,6 +841,7 @@
 0.0.0.0 umini.shujupie.com
 0.0.0.0 union-mlog.bigda.com
 0.0.0.0 union-record.oss-cn-zhangjiakou.aliyuncs.com
+0.0.0.0 union.eff.qq.com
 0.0.0.0 unityads.unity3d.com
 0.0.0.0 upc.zztfly.com
 0.0.0.0 update.avlyun.sec.miui.com
@@ -845,6 +854,7 @@
 0.0.0.0 utoken.umeng.com
 0.0.0.0 v.110route.cn
 0.0.0.0 v.adx.hubcloud.com.cn
+0.0.0.0 v.gdt.qq.com
 0.0.0.0 v1-ad.video.yximgs.com
 0.0.0.0 v2-ad.video.yximgs.com
 0.0.0.0 v2-api-channel-launcher.hismarttv.com
@@ -853,6 +863,7 @@
 0.0.0.0 v2mi.gdt.qq.com
 0.0.0.0 v3-ad.video.yximgs.com
 0.0.0.0 v3.gdt.qq.com
+0.0.0.0 v3mi.gdt.qq.com
 0.0.0.0 vd6.l.qq.com
 0.0.0.0 vi.l.qq.com
 0.0.0.0 video-ad.sm.cn

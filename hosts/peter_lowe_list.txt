@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_3.txt
-! Version: 1.0.18.61
-! Last modified: 2026-12-20T11:59:01.439Z
+! Version: 1.0.18.62
+! Last modified: 2026-12-27T13:00:22.504Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 1-1ads.com
 0.0.0.0 101com.com
@@ -331,8 +331,6 @@
 0.0.0.0 ads-dev.pinterest.com
 0.0.0.0 ads-game-187f4.firebaseapp.com
 0.0.0.0 ads-img.mozilla.org
-0.0.0.0 ads-impressions.com
-0.0.0.0 ads-monitor.xyz
 0.0.0.0 ads-twitter.com
 0.0.0.0 ads.365.mk
 0.0.0.0 ads.5ci.lt
@@ -588,7 +586,6 @@
 0.0.0.0 ads.yldmgrimg.net
 0.0.0.0 ads.youtube.com
 0.0.0.0 ads.yumenetworks.com
-0.0.0.0 ads.zorvec.name
 0.0.0.0 ads1-adnow.com
 0.0.0.0 ads1.msn.com
 0.0.0.0 ads1.virtual-nights.com
@@ -807,7 +804,6 @@
 0.0.0.0 aerserv.com
 0.0.0.0 af-ad.co.uk
 0.0.0.0 affec.tv
-0.0.0.0 affectionknit.com
 0.0.0.0 affili.net
 0.0.0.0 affiliate.1800flowers.com
 0.0.0.0 affiliate.dtiserv.com
@@ -930,7 +926,6 @@
 0.0.0.0 as.webmd.com
 0.0.0.0 as2.adserverhd.com
 0.0.0.0 aserv.motorsgate.com
-0.0.0.0 asewlfjqwlflkew.com
 0.0.0.0 askdriver.com
 0.0.0.0 aso1.net
 0.0.0.0 assets1.exgfnetwork.com
@@ -1091,6 +1086,7 @@
 0.0.0.0 blueconic.net
 0.0.0.0 bluekai.com
 0.0.0.0 bluelithium.com
+0.0.0.0 bluenest.net
 0.0.0.0 bluewhaleweb.com
 0.0.0.0 blushingbeast.com
 0.0.0.0 blushingbread.com
@@ -1208,7 +1204,6 @@
 0.0.0.0 chartbeat.com
 0.0.0.0 chartbeat.net
 0.0.0.0 chartboost.com
-0.0.0.0 checkmyimp.com
 0.0.0.0 checkstat.nl
 0.0.0.0 cherriescare.com
 0.0.0.0 childlikecrowd.com
@@ -1422,7 +1417,6 @@
 0.0.0.0 curiousmetal.com
 0.0.0.0 curtaincows.com
 0.0.0.0 curveshore.com
-0.0.0.0 cushiondrum.com
 0.0.0.0 customad.cnn.com
 0.0.0.0 customads.co
 0.0.0.0 customerevents.netflix.com
@@ -1477,7 +1471,6 @@
 0.0.0.0 directaclick.com
 0.0.0.0 directorym.com
 0.0.0.0 discountclick.com
-0.0.0.0 discover-tech.io
 0.0.0.0 discreetfield.com
 0.0.0.0 displayvertising.com
 0.0.0.0 disqusads.com
@@ -2285,7 +2278,6 @@
 0.0.0.0 mstrlytcs.com
 0.0.0.0 mtrcs.samba.tv
 0.0.0.0 mtree.com
-0.0.0.0 mtrtb.com
 0.0.0.0 munchkin.marketo.net
 0.0.0.0 mundanenail.com
 0.0.0.0 mushroomgods.com
@@ -2309,7 +2301,6 @@
 0.0.0.0 mystat-in.net
 0.0.0.0 mystat.pl
 0.0.0.0 mytop-in.net
-0.0.0.0 myweb3id.io
 0.0.0.0 n69.com
 0.0.0.0 naj.sk
 0.0.0.0 nakedly.ai
@@ -2529,7 +2520,6 @@
 0.0.0.0 placed.com
 0.0.0.0 placeframe.com
 0.0.0.0 placidactivity.com
-0.0.0.0 platc-tester.com
 0.0.0.0 plausible.avris.it
 0.0.0.0 plausibleio.workers.dev
 0.0.0.0 play4traffic.com
@@ -2883,6 +2873,7 @@
 0.0.0.0 shockinggrass.com
 0.0.0.0 shoppingads.com
 0.0.0.0 showads.pubmatic.com
+0.0.0.0 shredform.com
 0.0.0.0 shrillspoon.com
 0.0.0.0 shxtrk.com
 0.0.0.0 sicksmash.com
@@ -3415,7 +3406,6 @@
 0.0.0.0 view4cash.de
 0.0.0.0 viglink.com
 0.0.0.0 vilenexus.com
-0.0.0.0 virtualvincent.com
 0.0.0.0 visiblemeasures.com
 0.0.0.0 visistat.com
 0.0.0.0 visitbox.de
@@ -3479,6 +3469,7 @@
 0.0.0.0 widget.privy.com
 0.0.0.0 widgets.teads-xo.com
 0.0.0.0 wikia-ads.wikia.com
+0.0.0.0 wikiquotations.com
 0.0.0.0 win.iqm.com
 0.0.0.0 window.nixnet.cz
 0.0.0.0 wintricksbanner.googlepages.com

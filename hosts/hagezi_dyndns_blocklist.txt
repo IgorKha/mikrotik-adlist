@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_54.txt
-! Version: 1.0.17.62
-! Last modified: 2026-12-20T11:59:33.308Z
+! Version: 1.0.17.69
+! Last modified: 2026-12-27T13:01:01.637Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 dyn.addr.tools
 0.0.0.0 changeip.co.uk
@@ -112,13 +112,11 @@
 0.0.0.0 688.org
 0.0.0.0 6bc.us
 0.0.0.0 7766.org
-0.0.0.0 77uam.com
 0.0.0.0 7dns.org
 0.0.0.0 8005566.com
 0.0.0.0 8005566.net
 0.0.0.0 8800.org
 0.0.0.0 8866.org
-0.0.0.0 88zkt.com
 0.0.0.0 911domain.com
 0.0.0.0 9966.org
 0.0.0.0 aa.am
@@ -151,6 +149,7 @@
 0.0.0.0 aneisa.com
 0.0.0.0 angelcamddns.com
 0.0.0.0 anondns.net
+0.0.0.0 antongorbunov.com
 0.0.0.0 any64.de
 0.0.0.0 anyitsolution.com
 0.0.0.0 api64.de
@@ -256,6 +255,7 @@
 0.0.0.0 changeip.biz
 0.0.0.0 changeip.co
 0.0.0.0 changeip.com
+0.0.0.0 changeip.me
 0.0.0.0 changeip.name
 0.0.0.0 changeip.net
 0.0.0.0 changeip.org
@@ -284,6 +284,7 @@
 0.0.0.0 cloudns.cc
 0.0.0.0 cloudns.ch
 0.0.0.0 cloudns.cl
+0.0.0.0 cloudns.club
 0.0.0.0 cloudns.cx
 0.0.0.0 cloudns.eu
 0.0.0.0 cloudns.in
@@ -292,6 +293,8 @@
 0.0.0.0 cloudns.org
 0.0.0.0 cloudns.ph
 0.0.0.0 cloudns.pro
+0.0.0.0 cloudns.pw
+0.0.0.0 cloudns.us
 0.0.0.0 cloudwatch.net
 0.0.0.0 cloudxns.net
 0.0.0.0 cmirg.com
@@ -441,7 +444,6 @@
 0.0.0.0 dnsoray.cn
 0.0.0.0 dnsoray.com
 0.0.0.0 dnsoray.net
-0.0.0.0 dnspod.cn
 0.0.0.0 dnsrd.com
 0.0.0.0 dnsup.net
 0.0.0.0 dnsupdate.info
@@ -566,7 +568,6 @@
 0.0.0.0 dynu.systems
 0.0.0.0 dynuddns.com
 0.0.0.0 dynuddns.net
-0.0.0.0 dynup.net
 0.0.0.0 dynv4.net
 0.0.0.0 dynv6.com
 0.0.0.0 dynv6.net
@@ -916,10 +917,13 @@
 0.0.0.0 inc.gs
 0.0.0.0 independentonline.ro
 0.0.0.0 indevs.in
+0.0.0.0 inet2.org
 0.0.0.0 inflict.us
+0.0.0.0 info.gf
 0.0.0.0 info.tm
 0.0.0.0 inkcat.net
 0.0.0.0 innograph.com
+0.0.0.0 insidedns.com
 0.0.0.0 instanthq.com
 0.0.0.0 invitee.net
 0.0.0.0 iok.la
@@ -1187,6 +1191,7 @@
 0.0.0.0 mnode.net
 0.0.0.0 mobie.in
 0.0.0.0 moneyhome.biz
+0.0.0.0 monitorip.com
 0.0.0.0 monopolepower.com
 0.0.0.0 moonangel.com
 0.0.0.0 mooo.com
@@ -1338,11 +1343,11 @@
 0.0.0.0 now-dns.net
 0.0.0.0 now-dns.org
 0.0.0.0 nowddns.com
-0.0.0.0 ns01.biz
 0.0.0.0 ns01.info
 0.0.0.0 ns01.us
 0.0.0.0 ns02.biz
 0.0.0.0 ns02.info
+0.0.0.0 ns02.us
 0.0.0.0 ns1.name
 0.0.0.0 ns2.name
 0.0.0.0 ns3.name
@@ -1486,7 +1491,6 @@
 0.0.0.0 readmyblog.org
 0.0.0.0 rebatesrule.net
 0.0.0.0 recruitment7.com
-0.0.0.0 recyclesolutionsllc.com
 0.0.0.0 redirectme.net
 0.0.0.0 redundantdns.com
 0.0.0.0 remoteaccess.me
@@ -1872,7 +1876,6 @@
 0.0.0.0 yoursupport.biz
 0.0.0.0 yourtrap.com
 0.0.0.0 z0d.eu
-0.0.0.0 z86.ru
 0.0.0.0 zaibar.ro
 0.0.0.0 zanity.net
 0.0.0.0 zapto.live
