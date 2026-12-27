@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_55.txt
-! Version: 1.0.22.3
-! Last modified: 2026-12-20T11:59:33.177Z
+! Version: 1.0.22.10
+! Last modified: 2026-12-27T13:01:01.853Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 one4u.0lx.net
 0.0.0.0 ipfs.eth.aragon.network
@@ -283,7 +283,6 @@
 0.0.0.0 blackapplehost.com
 0.0.0.0 blackblogs.org
 0.0.0.0 blinkweb.com
-0.0.0.0 blltly.com
 0.0.0.0 blog.lc
 0.0.0.0 blog-online.eu
 0.0.0.0 blogcheese.com
@@ -412,7 +411,6 @@
 0.0.0.0 cloud-ip.biz
 0.0.0.0 cloud-ip.cc
 0.0.0.0 cloudflare-ipfs.com
-0.0.0.0 cloudnaery.net
 0.0.0.0 cloudns.asia
 0.0.0.0 cloudns.be
 0.0.0.0 cloudns.biz
@@ -499,7 +497,6 @@
 0.0.0.0 dinamikajambi.com
 0.0.0.0 diowebhost.com
 0.0.0.0 domain.lc
-0.0.0.0 doodlekit.com
 0.0.0.0 dot.tk
 0.0.0.0 douploads.net
 0.0.0.0 downfall.shop
@@ -566,7 +563,6 @@
 0.0.0.0 ezyro.com
 0.0.0.0 f11.us
 0.0.0.0 facebookid.live
-0.0.0.0 faceboook-app.com
 0.0.0.0 facepl.com
 0.0.0.0 familylobby.com
 0.0.0.0 fanclub.rocks
@@ -574,6 +570,7 @@
 0.0.0.0 fast-page.org
 0.0.0.0 fastshare.org
 0.0.0.0 fat-fly.com
+0.0.0.0 fb-business.com
 0.0.0.0 fcpages.com
 0.0.0.0 ferreracademy.com
 0.0.0.0 fileave.com
@@ -655,7 +652,6 @@
 0.0.0.0 gearhostpreview.com
 0.0.0.0 genblogger.com
 0.0.0.0 getenjoyment.net
-0.0.0.0 getfile.biz
 0.0.0.0 getresponsesite.com
 0.0.0.0 gg123.vip
 0.0.0.0 gilde.in
@@ -860,7 +856,6 @@
 0.0.0.0 lovestoblog.com
 0.0.0.0 lspmr.org
 0.0.0.0 lu.kg
-0.0.0.0 luzzati.com
 0.0.0.0 lyli.fi
 0.0.0.0 m.vu
 0.0.0.0 m-pages.com
@@ -957,7 +952,6 @@
 0.0.0.0 nyc.mn
 0.0.0.0 o.gp
 0.0.0.0 o-f.com
-0.0.0.0 o-link.top
 0.0.0.0 o-r.kr
 0.0.0.0 of-love.de
 0.0.0.0 officialsitebuilder.com

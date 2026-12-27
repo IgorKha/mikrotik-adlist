@@ -1,6 +1,6 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_14.txt
-! Version: 1.0.15.35
-! Last modified: 2026-12-20T11:59:19.767Z
+! Version: 1.0.15.38
+! Last modified: 2026-12-27T13:00:45.627Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 0.0.0.0 0daib.pl
 0.0.0.0 0x01n2ptpuz3.com
@@ -395,3 +395,8 @@
 0.0.0.0 pixitrixi-74785d71fbe1.herokuapp.com
 0.0.0.0 cm.idealmedia.io
 0.0.0.0 ssp.wp.pl
+0.0.0.0 zne1-ib.adnxs-simple.com
+0.0.0.0 pixel-router.gazeta.pl
+0.0.0.0 gtm.mediaexpert.pl
+0.0.0.0 gtm.tezenis.com
+0.0.0.0 sgtm.ikea.com

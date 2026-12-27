@@ -1,13 +1,13 @@
 ! Original: https://adguardteam.github.io/HostlistsRegistry/assets/filter_4.txt
-! Version: 1.0.19.97
-! Last modified: 2026-12-20T11:59:05.397Z
+! Version: 1.0.19.99
+! Last modified: 2026-12-27T13:00:27.364Z
 ! Transformed by: https://github.com/IgorKha/mikrotik-adlist
 !
 ! Title: Dan Pollock's List
 ! Description: List for blocking ads and preventing user tracking
-! Version: 1.0.19.97
+! Version: 1.0.19.99
 ! Homepage: https://someonewhocares.org/
-! Last modified: 2026-12-14T05:15:18.475Z
+! Last modified: 2026-12-24T23:09:51.181Z
 !
 ! Compiled by @adguard/hostlist-compiler v3.0.0
 !
@@ -2116,7 +2116,6 @@
 0.0.0.0 interpretation-reves.fr
 0.0.0.0 intevry.fr
 0.0.0.0 invelaconstructora.com
-0.0.0.0 invite.gezinti.com
 0.0.0.0 invited.blueconferencefield.com
 0.0.0.0 ipi9.fr
 0.0.0.0 iqmatrix.fr
@@ -2390,7 +2389,7 @@
 0.0.0.0 mightyfungi.fr
 0.0.0.0 mije.fr
 0.0.0.0 mikvr.comfortykive.xyz
-0.0.0.0 millida.net/
+0.0.0.0 millida.net
 0.0.0.0 mimikacooney.acemlnc.com
 0.0.0.0 mindshareworld.fr
 0.0.0.0 mineacraft.fr
@@ -3501,7 +3500,6 @@
 0.0.0.0 www.generaldocs.com
 0.0.0.0 www.gentleshadeox.pro
 0.0.0.0 www.getnexuscard.com
-0.0.0.0 www.gezinti.com
 0.0.0.0 www.ggdark.net
 0.0.0.0 www.giadungnguyennhat.com
 0.0.0.0 www.gifttifyagency.com
@@ -8365,7 +8363,6 @@
 0.0.0.0 getyour5kcredits0.blogspot.com
 0.0.0.0 getyourgiftnow2.blogspot.com
 0.0.0.0 getyourgiftnow3.blogspot.com
-0.0.0.0 gezinti.com
 0.0.0.0 ghb.console.adtarget.com.tr
 0.0.0.0 ghmtr.hit.gemius.pl
 0.0.0.0 giftcardchallenge.com
